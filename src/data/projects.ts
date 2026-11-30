@@ -92,6 +92,14 @@ export interface Story {
 
 export const latestStories: Story[] = [
   {
+    title: 'Navigating Eastern Caribbean on Icon of the Seas',
+    description:
+      "Ten days on the world's largest cruise ship — St. Maarten, St. Thomas, a day at CocoCay, and Thanksgiving somewhere out in the ocean, November 20–29, 2026.",
+    url: 'https://nepalboy.github.io/myworld/miami-cruise-trip-blog.html',
+    image: 'https://nepalboy.github.io/myworld/images/miami-cruise-cover.jpg',
+  },
+
+  {
     title: 'Hiking Cowles Mountain in Dashain - Oct 2026',
     description:
       "San Diego's most popular hike on a crystal-clear October morning: a full parking lot by 8 AM, the 1,591-foot summit — the highest point in the city — and 360-degree views from the ocean to the eastern mountains.",
