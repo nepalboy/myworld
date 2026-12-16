@@ -2,7 +2,8 @@ import { useEffect } from 'react';
 
 interface AdUnitProps {
     slot: string;
-    format?: 'auto' | 'fluid' | 'rectangle';
+    format?: 'auto' | 'fluid' | 'rectangle' | 'vertical' | 'horizontal';
+    className?: string;
     responsive?: 'true' | 'false';
     style?: React.CSSProperties;
 }
@@ -10,7 +11,7 @@ interface AdUnitProps {
 /**
  * Reusable Google AdSense Ad Unit component for myworld.
  */
-const AdUnit = ({ slot, format = 'auto', responsive = 'true', style }: AdUnitProps) => {
+const AdUnit = ({ slot, format = 'auto', responsive = 'true', style, className }: AdUnitProps) => {
     useEffect(() => {
         try {
             // @ts-ignore
@@ -21,7 +22,7 @@ const AdUnit = ({ slot, format = 'auto', responsive = 'true', style }: AdUnitPro
     }, []);
 
     return (
-        <div style={{ margin: '0', textAlign: 'center', maxHeight: '100px', overflow: 'hidden', ...style }}>
+        <div className={className} style={{ margin: '0', textAlign: 'center', overflow: 'hidden', ...style }}>
             <ins
                 className="adsbygoogle"
                 style={{ display: 'block' }}

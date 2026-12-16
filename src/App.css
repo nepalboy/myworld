@@ -455,3 +455,26 @@
     font-size: 1rem;
   }
 }
+
+/* AdSense placements */
+.ad-bottom {
+  max-width: 970px;
+  margin: 24px auto 8px;
+  padding: 0 16px;
+  min-height: 90px;
+}
+.ad-side {
+  display: none;
+}
+@media (min-width: 1500px) {
+  .ad-side {
+    display: block;
+    position: fixed;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 160px;
+    min-height: 600px;
+    z-index: 40;
+  }
+}

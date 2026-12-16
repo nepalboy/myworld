@@ -30,6 +30,14 @@ function App() {
           <Route path="/gallery" element={<GalleryPage />} />
         </Routes>
 
+        {/* AdSense: side rail (wide screens) + bottom banner */}
+        <aside className="ad-side" aria-label="Advertisement">
+          <AdUnit slot="8892136743" format="vertical" />
+        </aside>
+        <div className="ad-bottom" aria-label="Advertisement">
+          <AdUnit slot="1843512666" format="horizontal" />
+        </div>
+
         {/* Footer */}
         <footer className="footer">
           <div className="footer-content">
@@ -114,7 +122,6 @@ function HomePage() {
         </div>
       </section>
 
-      <AdUnit slot="home-top-ad" />
     </>
   );
 }
@@ -144,7 +151,6 @@ function CollectionsPage() {
         ))}
       </div>
 
-      <AdUnit slot="collections-top-ad" />
     </section>
   );
 }
