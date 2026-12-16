@@ -92,6 +92,13 @@ export interface Story {
 
 export const latestStories: Story[] = [
   {
+    title: 'Black Mountain — Dec 15, 2026 Hike',
+    description:
+      'From the PQ water tank service road up the Manzanita Loop Trail to the 1,554-foot Black Mountain summit — impossibly green, still-wet trails, a muddy stretch, and a labelled 360° panorama from San Clemente Island to Mt Woodson. 4.13 miles in 2 hours 44 minutes.',
+    url: 'https://muse.ai/s/iron-mountain-dec-15-2026-hike-yxw6xphxuixpzxza/e1HonH3KinfMvV_gbDjEUD70f7aigaEWQYacgjwz1fw',
+    image: 'https://nepalboy.github.io/myworld/images/black-mountain-cover.jpg',
+  },
+  {
     title: 'Navigating Eastern Caribbean on Icon of the Seas',
     description:
       "Ten days on the world's largest cruise ship — St. Maarten, St. Thomas, a day at CocoCay, and Thanksgiving somewhere out in the ocean, November 20–29, 2026.",
