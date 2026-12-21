@@ -92,6 +92,13 @@ export interface Story {
 
 export const latestStories: Story[] = [
   {
+    title: 'Hot Springs Mountain — Dec 20, 2026 Hike',
+    description:
+      'It was a beautiful Sunday morning. We drove all the way from San Diego to the trailhead of Hot Springs Mountain — the highest peak in San Diego County at 6,533 feet. Windy, flat, and beautiful on top, with a summit compass from the snow peaks in the north to the Salton Sea in the east. 3 hours 58 minutes, trailhead to trailhead.',
+    url: 'https://muse.ai/s/hot-springs-mountain-dec-20-2026-hike-lu6xs9xtxnxj5yz/kjHD4yVFtyLs6M-AooRlMdrsINdwAmB8JYL0ts47voM',
+    image: '/images/hot-springs-mountain-summit.jpg',
+  },
+  {
     title: 'Black Mountain — Dec 15, 2026 Hike',
     description:
       'From the PQ water tank service road up the Manzanita Loop Trail to the 1,554-foot Black Mountain summit — impossibly green, still-wet trails, a muddy stretch, and a labelled 360° panorama from San Clemente Island to Mt Woodson. 4.13 miles in 2 hours 44 minutes.',
