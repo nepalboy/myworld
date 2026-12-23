@@ -326,6 +326,14 @@ export const latestStories: Story[] = [
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_c6dca6d15d2ebb4f.png",
   },
   {
+    title: "2015 - Conundrum of Nature",
+    date: "June 5, 2016",
+    category: "travel",
+    description: "It was on early February I knew that I am moving to San Diego. When I started to share my new destiny , many people were not only amazed , but shocked and jealous. Poor me,I even don't know what it means to me as i was driven by the immigration chaos , that hunted me for some…",
+    url: "https://nepalboy.github.io/Travelnew/#/post/2015-conundrum-of-nature",
+    image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_26446feb487e131d.jpg",
+  },
+  {
     title: "Road Trip - Kansas City to San Diego in Nutshell",
     date: "March 22, 2015",
     category: "travel",
@@ -336,7 +344,7 @@ export const latestStories: Story[] = [
   {
     title: "Lawrence in Nutshell",
     date: "July 14, 2013",
-    category: "others",
+    category: "travel",
     description: "<!-- @page { margin: 0.79in } P { margin-bottom: 0.08in } --> Lawrence, Kansas is a small beautiful town in the western outskirt of Kansas City and 245 miles east from Geographic Center of US, Lebanon, Kansas. The sixth largest city in the state of Kansas with the population…",
     url: "https://nepalboy.github.io/Travelnew/#/post/lawrence-in-nutshell",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/placeholder.svg",
@@ -540,13 +548,5 @@ export const latestStories: Story[] = [
     description: "It was a beautiful evening in the month of June 2006, when I was nominated for a 10-month professional computing course in China. This experience opened my eyes to a vibrant culture and a rapidly advancing technological landscape, marking the beginning of many international…",
     url: "https://nepalboy.github.io/Travelnew/#/post/life-in-nanjing",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/placeholder.svg",
-  },
-  {
-    title: "2015 - Conundrum of Nature",
-    date: "June 5, 2016",
-    category: "others",
-    description: "It was on early February I knew that I am moving to San Diego. When I started to share my new destiny , many people were not only amazed , but shocked and jealous. Poor me,I even don't know what it means to me as i was driven by the immigration chaos , that hunted me for some…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/2015-conundrum-of-nature",
-    image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_26446feb487e131d.jpg",
   },
 ];
