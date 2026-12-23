@@ -1,10 +1,9 @@
 import { HashRouter as Router, Routes, Route, Link } from 'react-router-dom';
 import './App.css';
-import ProjectCard from './components/ProjectCard';
 import About from './components/About';
 import GallerySection from './components/GallerySection';
 import AdUnit from './components/AdUnit';
-import { projects, latestStories } from './data/projects';
+import { latestStories } from './data/projects';
 
 function App() {
   return (
@@ -73,27 +72,6 @@ function HomePage() {
         </div>
       </section>
 
-<section id="projects" className="projects-section">
-        <div className="section-header">
-          <h2 className="section-title">Showcase of My Passions</h2>
-          <p className="section-subtitle">
-            A showcase of my passions - travel, security, photography, and storytelling
-          </p>
-        </div>
-        <div className="projects-grid">
-          {projects.map((project, index) => (
-            <ProjectCard
-              key={index}
-              title={project.title}
-              description={project.description}
-              tags={project.tags}
-              url={project.url}
-              icon={project.icon}
-              image={project.image}
-            />
-          ))}
-        </div>
-      </section>
 
       <section className="stories-section">
         <div className="section-header">
