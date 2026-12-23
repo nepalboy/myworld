@@ -81,6 +81,7 @@ function HomePage() {
               {latestStories.filter((s) => s.category === 'travel').map((story) => (
                 <a key={story.title} href={story.url} target="_blank" rel="noopener noreferrer" className="story-card">
                   <img src={story.image} alt={story.title} className="story-image" loading="lazy" />
+                  {story.badge && <span className="story-badge">{story.badge}</span>}
                   <h3 className="story-title">{story.title}</h3>
                   <p className="story-date">{story.date}</p>
                   <p className="story-description">{story.description}</p>
@@ -95,6 +96,7 @@ function HomePage() {
               {latestStories.filter((s) => s.category === 'others').map((story) => (
                 <a key={story.title} href={story.url} target="_blank" rel="noopener noreferrer" className="story-card story-card-others">
                   <img src={story.image} alt={story.title} className="story-image" loading="lazy" />
+                  {story.badge && <span className="story-badge">{story.badge}</span>}
                   <h3 className="story-title">{story.title}</h3>
                   <p className="story-date">{story.date}</p>
                   <p className="story-description">{story.description}</p>

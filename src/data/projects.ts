@@ -90,9 +90,19 @@ export interface Story {
   description: string;
   url: string;
   image: string;
+  badge?: string;
 }
 
 export const latestStories: Story[] = [
+  {
+    title: "The Hope",
+    date: "Dec 22, 2026",
+    category: "others",
+    description: "The Hope: A Memoir from the Foothills of the Himalayas — my book about growing up in Nepal during wartime, living with bipolar disorder, pursuing education against the odds, immigrating to the United States, and holding on to hope through it all. Available in paperback and ebook.",
+    url: "https://www.amazon.com/Hope-Foothills-Himalayas-education-immigration/dp/1801287775",
+    image: "/book-cover.jpg",
+    badge: "📖 Book",
+  },
   {
     title: "MedicSec",
     date: "Dec 22, 2026",
@@ -116,14 +126,6 @@ export const latestStories: Story[] = [
     description: "Covering San Diego's soccer culture: San Diego FC in Major League Soccer, the vibrant youth soccer scene, community tournaments, and matchday experiences around America's Finest City. Schedules, stories, and snapshots from the stands and the sidelines.",
     url: "https://soccer.nepaliboy.com/",
     image: "/images/soccer-preview.png",
-  },
-  {
-    title: "The Hope",
-    date: "Dec 22, 2026",
-    category: "others",
-    description: "The Hope: A Memoir from the Foothills of the Himalayas — my book about growing up in Nepal during wartime, living with bipolar disorder, pursuing education against the odds, immigrating to the United States, and holding on to hope through it all. Available in paperback and ebook.",
-    url: "https://www.amazon.com/Hope-Foothills-Himalayas-education-immigration/dp/1801287775",
-    image: "/book-cover.jpg",
   },
   {
     title: "My Muse Everest",

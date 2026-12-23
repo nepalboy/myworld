@@ -543,3 +543,5 @@ body, .app { background: var(--page-bg); }
   .stories-layout { grid-template-columns: 1fr; }
   .stories-grid-travel { grid-template-columns: 1fr; }
 }
+
+.story-badge { display: inline-block; background: #1d4ed8; color: #ffffff; font-weight: 700; font-size: 0.8rem; padding: 0.2rem 0.6rem; border-radius: 999px; margin: 0 0 0.4rem 0; letter-spacing: 0.02em; }
