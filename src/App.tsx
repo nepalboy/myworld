@@ -41,7 +41,7 @@ function App() {
         <footer className="footer">
           <div className="footer-content">
             <p>&copy; 2026 Nepaliboy.com — Ravi Dhungel. Stories on Nepal travel, Himalayan trekking, medical device cybersecurity, photography, immigration, and San Diego life.</p>
-            <p className="footer-meta">Last updated: October 2026 | San Diego</p>
+            <p className="footer-meta">Last updated: December 22, 2026 | San Diego</p>
             <div className="footer-links">
               <a href="https://nepalboy.github.io/Travelnew/#/" target="_blank" rel="noopener noreferrer" className="footer-link">
                 Travel Blog
@@ -71,6 +71,28 @@ function HomePage() {
         <div className="hero-content">
           <h1 className="hero-title">Welcome to Nepaliboy.com</h1>
           <p className="hero-sub">From the Foothills of the Himalayas to the Coast of California</p>
+        </div>
+      </section>
+
+<section id="projects" className="projects-section">
+        <div className="section-header">
+          <h2 className="section-title">Showcase of My Passions</h2>
+          <p className="section-subtitle">
+            A showcase of my passions - travel, security, photography, and storytelling
+          </p>
+        </div>
+        <div className="projects-grid">
+          {projects.map((project, index) => (
+            <ProjectCard
+              key={index}
+              title={project.title}
+              description={project.description}
+              tags={project.tags}
+              url={project.url}
+              icon={project.icon}
+              image={project.image}
+            />
+          ))}
         </div>
       </section>
 
