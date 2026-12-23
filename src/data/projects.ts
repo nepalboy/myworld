@@ -262,14 +262,6 @@ export const latestStories: Story[] = [
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_c6dca6d15d2ebb4f.png",
   },
   {
-    title: "2015 - Conundrum of Nature",
-    date: "June 5, 2016",
-    category: "others",
-    description: "It was on early February I knew that I am moving to San Diego. When I started to share my new destiny , many people were not only amazed , but shocked and jealous. Poor me,I even don't know what it means to me as i was driven by the immigration chaos , that hunted me for some…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/2015-conundrum-of-nature",
-    image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_26446feb487e131d.jpg",
-  },
-  {
     title: "Road Trip - Kansas City to San Diego in Nutshell",
     date: "March 22, 2015",
     category: "travel",
@@ -392,7 +384,7 @@ export const latestStories: Story[] = [
   {
     title: "US@May 2009 - Reminiscent of past",
     date: "September 6, 2009",
-    category: "others",
+    category: "travel",
     description: "May 6, 2009 , Kathmandu After traveling from all the way from Katmandu to St. Louis via Delhi-London-Dallas, it was exhilarating but a long and hectic flight with so many hassles of security checks and stop over. Delhi airport was crowded with many peoples lying in floors…",
     url: "https://nepalboy.github.io/Travelnew/#/post/us-may-2009-reminiscent-of-past",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/placeholder.svg",
@@ -484,5 +476,13 @@ export const latestStories: Story[] = [
     description: "It was a beautiful evening in the month of June 2006, when I was nominated for a 10-month professional computing course in China. This experience opened my eyes to a vibrant culture and a rapidly advancing technological landscape, marking the beginning of many international…",
     url: "https://nepalboy.github.io/Travelnew/#/post/life-in-nanjing",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/placeholder.svg",
+  },
+  {
+    title: "2015 - Conundrum of Nature",
+    date: "June 5, 2016",
+    category: "others",
+    description: "It was on early February I knew that I am moving to San Diego. When I started to share my new destiny , many people were not only amazed , but shocked and jealous. Poor me,I even don't know what it means to me as i was driven by the immigration chaos , that hunted me for some…",
+    url: "https://nepalboy.github.io/Travelnew/#/post/2015-conundrum-of-nature",
+    image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_26446feb487e131d.jpg",
   },
 ];
