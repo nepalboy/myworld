@@ -172,7 +172,7 @@ export const latestStories: Story[] = [
     date: "Nov 20–29, 2026",
     category: "travel",
     description: "Ten days on the world's largest cruise ship — St. Maarten, St. Thomas, a day at CocoCay, and Thanksgiving somewhere out in the ocean, November 20–29, 2026.",
-    url: "https://nepalboy.github.io/myworld/miami-cruise-trip-blog.html",
+    url: "https://nepalilad.blogspot.com/2026/11/navigating-eastern-caribbean-on-icon-of.html",
     image: "https://nepalboy.github.io/myworld/images/miami-cruise-cover.jpg",
   },
   {
@@ -204,7 +204,7 @@ export const latestStories: Story[] = [
     date: "Aug 22, 2026",
     category: "travel",
     description: "We drove up from San Diego with real excitement — the kind only a theme park day can bring. There was no traffic at all, and we reached the park pretty early, which felt like a small victory before the day even began. Lunch at the chicken place was good. Mrs. Knott's famous…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/knotts-berry-farm-ryan-ella",
+    url: "https://nepalilad.blogspot.com/2026/08/knotts-berry-farm-with-ryan-and-ella.html",
     image: "https://nepalboy.github.io/Travelnew/images/knotts/knotts-cover.jpg",
   },
   {
@@ -220,7 +220,7 @@ export const latestStories: Story[] = [
     date: "Dec 25, 2025 - Jan 17, 2026",
     category: "travel",
     description: "In contrast, the Andes of South America—where Aconcagua reigns supreme—offer a different kind of majesty. Spanning the entire length of the continent, the Andes are the longest continental mountain range in the world. They feel older, more expansive, and rugged in a way that…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/aconcagua-expedition-andes",
+    url: "https://nepalilad.blogspot.com/2026/01/trip-to-aconcagua-22841-ft.html",
     image: "https://nepalboy.github.io/Travelnew/images/journal/journal_52db77b2148c14e855f2246b33eec686.jpeg",
   },
   {
