@@ -186,7 +186,7 @@ export const latestStories: Story[] = [
     date: "Oct 18, 2026",
     category: "travel",
     description: "San Diego's most popular hike on a crystal-clear October morning: a full parking lot by 8 AM, the 1,591-foot summit — the highest point in the city — and 360-degree views from the ocean to the eastern mountains.",
-    url: "https://nepalboy.github.io/Travelnew/#/post/cowles-mountain-sunrise-hike",
+    url: "https://nepalilad.blogspot.com/2026/10/hiking-cowles-mountain-in-dashain-oct.html",
     image: "https://nepalboy.github.io/Travelnew/images/cowles/cowles-01.jpg",
   },
   {
@@ -194,7 +194,7 @@ export const latestStories: Story[] = [
     date: "Sep 20, 2026",
     category: "travel",
     description: "Mission Trails Regional Park is San Diego's backyard wilderness, and the twin peaks of South and North Fortuna are its best half-day hike. Trailhead directions, elevation profiles, and photos from a weekend traverse of both summits.",
-    url: "https://nepalboy.github.io/Travelnew/#/post/north-south-fortuna-mission-trails",
+    url: "https://nepalilad.blogspot.com/2026/09/exploring-south-and-north-fortuna.html",
     image: "https://nepalboy.github.io/Travelnew/images/fortuna/fortuna-cover.jpg",
   },
   {
@@ -202,7 +202,7 @@ export const latestStories: Story[] = [
     date: "Sep 19, 2026",
     category: "travel",
     description: "Torrey Pines State Natural Reserve has some of the most dramatic coastal scenery in Southern California — sandstone cliffs, rare Torrey pine trees, and sweeping views of the Pacific. My photo walk through the reserve, with trail notes and the best overlooks.",
-    url: "https://nepalboy.github.io/Travelnew/#/post/torrey-pines-scenic-hike",
+    url: "https://nepalilad.blogspot.com/2026/09/the-most-beautiful-scenic-hike-of-san.html",
     image: "https://nepalboy.github.io/Travelnew/images/torrey-pines/torrey-cover.jpg",
   },
   {
@@ -234,7 +234,7 @@ export const latestStories: Story[] = [
     date: "June 27, 2025",
     category: "others",
     description: "Leaving Rancho Penasquitos at 7:30 PM, it was a long-awaited moment. I was counting the day. It's been a while since I bought a ticket. Shakira for me is an icon of humanity, a divine success, an empathy, a sport, human civilization and a unity in the polarized world. It's…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/shakira-concert-san-diego",
+    url: "https://nepalilad.blogspot.com/2025/06/shakira-shakes-snapdragon-unforgettable.html",
     image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCfwyTWz2IZiQrTsI8ZXmOcaLy1qxnxRpX1yYaMqI9HWRLvowlhITBhOw93zYPTNcmMYoC1g3Yt_hcukq7LqDfixrUzgt4Ht-Qm6ORej6Lrj8e2UCRPHU-wz60kI5cKshn_zgic9u3dzF1h1wae1yq3FCllF5y7ZcZQbWnbdggxv0c7xuigqyORw/w300-h400/IMG_3280.JPEG",
   },
   {
@@ -242,7 +242,7 @@ export const latestStories: Story[] = [
     date: "May 18, 2025",
     category: "travel",
     description: "“Jambo Jambo Bwana Habari Gani Nzuri Sana Wageni MwakariBishwa Kilimanjaro” - Kilimanjaro song \"Oh, the sheer variety of Kilimanjaro's terrain! It's like stepping through different worlds on a single mountain. You begin in the warmth of an equatorial setting at the base,…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/hiking-kilimanjaro",
+    url: "https://nepalilad.blogspot.com/2025/05/hiking-kilimanjaro-roof-of-africa.html",
     image: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXcOdgrNratZDgXqn6MfCsMopcCNVsJOISnfijo7MV1IMK6OFXACj32egHGEjj9xZbeKN0soMPUliFG9n47Q733WHO-55ARytS0rJ7HiHwyo50QkUXVrVanNl90Uxp81FyG8KK3LbA?key=RG9KWpZ8wPjWWIcXoGdZIEc4",
   },
   {
@@ -250,7 +250,7 @@ export const latestStories: Story[] = [
     date: "December 14, 2024",
     category: "travel",
     description: "Sep 11, 2024 Onion Valley Camp Ground (9600 ft) - Day 01 Today marks the beginning of our adventure...",
-    url: "https://nepalboy.github.io/Travelnew/#/post/hiking-mt-whitney",
+    url: "https://nepalilad.blogspot.com/2024/12/hiking-mt-whitney-2024.html",
     image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgv4IzpVjl0RlQ0Qp4xwquMoz7jLrokwOW02O1GILIVQsQWeutgGMwU4htUvyDo7f6dFaYcvTZ0JJlVEeeRA40aMSRgCDwwiV7OknUR5rLbb_nb2jTlTtsa_kWUdeo0Nwlqo25jBcoWyU_evy_5UyR2tDeR0S1dbhxb1yJCAr8vbXtoIUH-vkYdwQ/w640-h480/IMG_1312.HEIC",
   },
   {
@@ -258,7 +258,7 @@ export const latestStories: Story[] = [
     date: "December 31, 2023",
     category: "travel",
     description: "The trek to Everest Base Camp (5,364m) is the hardest and most rewarding thing I've done on foot: Lukla's mountain airstrip, Namche Bazaar's teahouses, and sunrise over the Khumbu Icefall. My full day-by-day account, with packing lessons for high-altitude trekking in Nepal.",
-    url: "https://nepalboy.github.io/Travelnew/#/post/hiking-to-everest-base-camp",
+    url: "https://nepalilad.blogspot.com/2023/12/hiking-to-everest-base-camp.html",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_b2260118228568a9.jpeg",
   },
   {
@@ -266,7 +266,7 @@ export const latestStories: Story[] = [
     date: "December 29, 2022",
     category: "travel",
     description: "It was a beautiful day on December 24, the Chrismas eve and we headed towards the Catalina Island. It was an hour drive from San Diego to Dana point and one hour fifteen minutes via catalina express west in pacific ocean. The Dana point itself was great place to explore with…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/trip-to-catalina-island",
+    url: "https://nepalilad.blogspot.com/2022/12/trip-to-catalina-island.html",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_1f0beea434a68c03.jpg",
   },
   {
@@ -274,7 +274,7 @@ export const latestStories: Story[] = [
     date: "December 26, 2021",
     category: "travel",
     description: "It was the decision that I took at the end of the year, December of 2021. I had always wanted skydiving after seeing cool Hollywood television series growing up in Nepal. I searched Google, did some basic research on safety, and figured out that it's 0.003 casualties per 1000…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/skydiving-san-diego",
+    url: "https://nepalilad.blogspot.com/2021/12/sky-diving-in-san-diego-california.html",
     image: "https://blogger.googleusercontent.com/img/a/AVvXsEiKz3pgnnyhkQrLBYm7PjHZqQAZIjhXiihp9tIMvasXbK_Py0BQzYfXm_PTfr8r93Qe5goQn7iJ9Q8c8QtIDOWMDhLSyZm3lig4G2_L6iHdBvmgDVK3k4dlhNteK80k0OxVOCTW9h0tuEvGOo1ICcOvfjv9IvTtBK1cjr0u9R_uFZxQzA6_5lA=s3840",
   },
   {
@@ -282,7 +282,7 @@ export const latestStories: Story[] = [
     date: "April 18, 2021",
     category: "travel",
     description: "It was a beautiful day on April 11, 2021, I have decided to hike to Mt. Palomar, 6138 Ft in altitude. We decided to park the car in the 95/76 intersection (33.32953375294505, -117.16200644173152) and do the car pooling. It was about 1 hr 40m from the northern part of San…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/southern-california-hike-to-palomar-mountain-6138-ft",
+    url: "https://nepalilad.blogspot.com/2021/04/southern-california-hike-to-palomar.html",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_05985ac3468a3422.jpg",
   },
   {
@@ -290,7 +290,7 @@ export const latestStories: Story[] = [
     date: "March 21, 2021",
     category: "others",
     description: "It was the climax of COVID pandemic in early 2021 but the light was in the tunnel. The two vaccines moderna and pfizer were already in the market and the challenge across the world is how to administer and manage the supply chain of these vaccines beside the manufacturing and…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/a-lifetime-volunteering-opportunity-at-petco-covid-vaccinati",
+    url: "https://nepalilad.blogspot.com/2021/03/a-lifetime-volunteering-opportunity-at.html",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_e6cf78cd33469bd4.png",
   },
   {
@@ -298,7 +298,7 @@ export const latestStories: Story[] = [
     date: "October 7, 2018",
     category: "travel",
     description: "Welcome to the Portland, Oregon where mountains meet the Pacific. America's one of the finest city with sustainability ingrained in the genetics and the liberalism hyped for generations to generation, unequivocally as most liberal cities, the homelessness thrives! - what went…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/trip-to-portland-oregon-a-mixed-feelings-of-euphoria-and-des",
+    url: "https://nepalilad.blogspot.com/2018/10/trip-to-portland-oregon-mixed-feelings.html",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_6388fa80fefc68da.jpeg",
   },
   {
@@ -314,7 +314,7 @@ export const latestStories: Story[] = [
     date: "May 29, 2017",
     category: "travel",
     description: "The trail looks truly natural and aesthetically pleasant. The indispensable sage to hike and feel the himalayas surmounts by the superiority of nature and the cultural depth of the region. Experiencing the diverse landscapes from lush valleys to high altitude passes is a…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/traveling-in-himalayas",
+    url: "https://nepalilad.blogspot.com/2017/05/traveling-in-himalayas-experiencing.html",
     image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRU9Nf-vGysb3GPtagMYdmBRQnzwshOXwAGxYKQvN30BxbT9_ph6tXUwYC-TizEAwjVozgEZ4xOt5dXOs7c_1tniZa-R7FvO_59H9hp8dZ3ARfiiGtx9cdqI7cXwYSbgYUUJbI/s640/G0040132.JPG",
   },
   {
@@ -322,7 +322,7 @@ export const latestStories: Story[] = [
     date: "April 1, 2017",
     category: "travel",
     description: "It was early morning on March 18, 2017 when David, Mariya and myself decided to hike on Anza Borego Desert, 94 miles north east from San Diego. It has been quite foggy morning for last couple of weeks as the day temperature rises on San Diego . With the rise in temperature in…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/hiking-anza-borrego-desert-state-park",
+    url: "https://nepalilad.blogspot.com/2017/04/hiking-anza-borrego-desert-state-park.html",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_c6dca6d15d2ebb4f.png",
   },
   {
@@ -330,7 +330,7 @@ export const latestStories: Story[] = [
     date: "June 5, 2016",
     category: "travel",
     description: "It was on early February I knew that I am moving to San Diego. When I started to share my new destiny , many people were not only amazed , but shocked and jealous. Poor me,I even don't know what it means to me as i was driven by the immigration chaos , that hunted me for some…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/2015-conundrum-of-nature",
+    url: "https://nepalilad.blogspot.com/2016/06/2015-conundrum-of-nature.html",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_26446feb487e131d.jpg",
   },
   {
@@ -338,7 +338,7 @@ export const latestStories: Story[] = [
     date: "March 22, 2015",
     category: "travel",
     description: "Traveling all the way from the Geographic Mean of United States to the south west city , San Diego was really exciting and fun. I had traveled to Acadia National Park couple of years back on 2009 and it just look so amazing when I see the map that I have been to North Eastern…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/road-trip-kansas-city-to-san-diego-in-nutshell",
+    url: "https://nepalilad.blogspot.com/2015/03/road-trip-kansas-to-san-diego-in.html",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_9f81c7b3771b1661.png",
   },
   {
@@ -346,7 +346,7 @@ export const latestStories: Story[] = [
     date: "July 14, 2013",
     category: "travel",
     description: "<!-- @page { margin: 0.79in } P { margin-bottom: 0.08in } --> Lawrence, Kansas is a small beautiful town in the western outskirt of Kansas City and 245 miles east from Geographic Center of US, Lebanon, Kansas. The sixth largest city in the state of Kansas with the population…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/lawrence-in-nutshell",
+    url: "https://nepalilad.blogspot.com/2013/07/lawrence-in-nutshell.html",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/placeholder.svg",
   },
   {
@@ -354,7 +354,7 @@ export const latestStories: Story[] = [
     date: "January 6, 2013",
     category: "travel",
     description: "Its been almost three weeks after my graduation. Graduating again after ten years!! After applying for more than 150 job applications, I started getting opportunities to have phone interviews. I had more than thirty interviews, each of them lasting almost an hour, and more…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/reminiscent-of-carbondale-11-12-and-inspiring-five-l",
+    url: "https://nepalilad.blogspot.com/2013/01/reminiscent-of-carbondale-1112-and.html",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_51f503d98390820d.jpg",
   },
   {
@@ -362,7 +362,7 @@ export const latestStories: Story[] = [
     date: "November 27, 2012",
     category: "travel",
     description: "Light At The End of The Tunnel : source: vidomosti-ua.com Time was moving faster than ever and the life is traversing through the continuum of metamorphosis, swinging like a virtuous cycle of weather in mid-west. The change would be inherently different and complete the…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/fall-of-2012-reinventing-myself",
+    url: "https://nepalilad.blogspot.com/2012/11/fall-of-2012.html",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_12e23eba0dd1ea11.jpg",
   },
   {
@@ -370,7 +370,7 @@ export const latestStories: Story[] = [
     date: "September 1, 2012",
     category: "travel",
     description: "The long summer days were fading further away towards the end but were naturally gorgeous. The temperature was crazy rises hundreds for a week and cools down little in a while, taking us to and fro in a natural helm. The school and Carbondale looked utterly deserted. We made…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/the-change-summer-of-2012",
+    url: "https://nepalilad.blogspot.com/2012/09/the-changesummer-of-2012.html",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_07483f73f932b773.jpg",
   },
   {
@@ -378,7 +378,7 @@ export const latestStories: Story[] = [
     date: "April 15, 2012",
     category: "travel",
     description: "When I pull the curtain of window in bedroom, the white snow has already covered the ground. It was the first snow of the season. We were about to leave for a trip of 2700 miles all the way to New York from Illinois. That was one of my dreams to travel all the way from…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/2012-to-2069-the-game-of-number",
+    url: "https://nepalilad.blogspot.com/2012/04/2012-to-2069-game-of-number.html",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/placeholder.svg",
   },
   {
@@ -386,7 +386,7 @@ export const latestStories: Story[] = [
     date: "December 23, 2011",
     category: "travel",
     description: "The clock ticks seamlessly for 365 days. The beautiful greenery are gone; trees are hibernating for the snow that might precipitate any time. They look insanely naked, utterly natural, and blatantly transparent.The sun loves to hide, most of the time. I didn’t realize that…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/24-7-365-days-cocktail-of-past-present-and-future",
+    url: "https://nepalilad.blogspot.com/2011/12/247365-days-cocktail-of-past-present.html",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/placeholder.svg",
   },
   {
@@ -394,7 +394,7 @@ export const latestStories: Story[] = [
     date: "October 10, 2011",
     category: "travel",
     description: "The Garden of Rocks, IL is a colossal pinnacle of rock that tranquilizes the thought far beyond the horizon. As we watched the Shawnee National Forest, we can feel ourselves in the foothill of Himalayas in front of us, mesmerizing the wonderful high cliffs and rocks with…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/fall-in-carbondale",
+    url: "https://nepalilad.blogspot.com/2011/10/fall-in-carbondale.html",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_54367690e344e8b5.jpg",
   },
   {
@@ -402,7 +402,7 @@ export const latestStories: Story[] = [
     date: "August 27, 2011",
     category: "travel",
     description: "As the sun gets more hotter and the days become muggy and humid, the life in carbondale conspicuously irks in the mid-day of August. However, the greenish environment and the schools dynamics with new students keeps the city cunningly vibrant and beautiful, leaving back the…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/the-summer-of-2011",
+    url: "https://nepalilad.blogspot.com/2011/08/summer-of-2011.html",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_46d255b8efc22ecb.jpg",
   },
   {
@@ -410,7 +410,7 @@ export const latestStories: Story[] = [
     date: "June 24, 2011",
     category: "travel",
     description: "The days have already started to creep, inherently long and dry, explicitly muggy and humid, life seem to freeze in the mid-day and waiting for more severe hot weather to experience. The hot weather has puffy effect in the life-style of an individual compelling them to stay…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/after-six-months",
+    url: "https://nepalilad.blogspot.com/2011/06/after-six-months.html",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/placeholder.svg",
   },
   {
@@ -418,7 +418,7 @@ export const latestStories: Story[] = [
     date: "May 14, 2011",
     category: "travel",
     description: "It was blatantly a horrifying and a thrilling experience when tornado was about to hit the Carbondale. As usual I used to hear the Tornado warning siren every Tuesday in the school and used to be curious of its importance and its existence in the beginning. The tornado passed…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/the-wind-moves-on",
+    url: "https://nepalilad.blogspot.com/2011/05/wind-moves-on.html",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/placeholder.svg",
   },
   {
@@ -426,7 +426,7 @@ export const latestStories: Story[] = [
     date: "April 3, 2011",
     category: "travel",
     description: "It’s been more than hundred days now. Life keeps moving faster than before, conspicuously with the insignia of hope and ambitions flying higher and faster than ever. The school keeps on making me busy and I was moving vividly in the vicinity of indulgent philosophy towards…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/after-100-days",
+    url: "https://nepalilad.blogspot.com/2011/04/after-100-days.html",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/placeholder.svg",
   },
   {
@@ -434,7 +434,7 @@ export const latestStories: Story[] = [
     date: "February 4, 2011",
     category: "travel",
     description: "The change is inevitable. The change in life, the weather, the need, the perceptions and even ideologies changes with time although it has not been reflected so much inside and outside. It has been more than a month in Carbondale and still I am wondering about my past life…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/after-one-month",
+    url: "https://nepalilad.blogspot.com/2011/02/after-one-month.html",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/placeholder.svg",
   },
   {
@@ -442,7 +442,7 @@ export const latestStories: Story[] = [
     date: "January 3, 2011",
     category: "travel",
     description: "Even after traveling thousands of miles, the transition continues. I was really worried abut my long and hectic travel as I have to travel more than thirty six hours. Traveling for the first time in plane was fun after that it has always been the pain in an ass. The military…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/transition-i",
+    url: "https://nepalilad.blogspot.com/2011/01/transition-i.html",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_586ffe95237b293d.jpg",
   },
   {
@@ -450,7 +450,7 @@ export const latestStories: Story[] = [
     date: "November 16, 2010",
     category: "travel",
     description: "After working for 3028 days in Nepalese Army, I am getting honorable discharge from the Military. It was my choice. I started the career in military at the time when the insurgency was at climax. I still remember the General lauding us during our appointment procession for…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/transition",
+    url: "https://nepalilad.blogspot.com/2010/11/transition.html",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_a1b466ab9b31e0f3.gif",
   },
   {
@@ -458,7 +458,7 @@ export const latestStories: Story[] = [
     date: "September 6, 2009",
     category: "travel",
     description: "May 6, 2009 , Kathmandu After traveling from all the way from Katmandu to St. Louis via Delhi-London-Dallas, it was exhilarating but a long and hectic flight with so many hassles of security checks and stop over. Delhi airport was crowded with many peoples lying in floors…",
-    url: "https://nepalboy.github.io/Travelnew/#/post/us-may-2009-reminiscent-of-past",
+    url: "https://nepalilad.blogspot.com/2009/09/usmay-2009-reminiscent-of-past.html",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/placeholder.svg",
   },
   {
