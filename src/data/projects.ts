@@ -400,7 +400,7 @@ export const latestStories: Story[] = [
   {
     title: "The End Begins",
     date: "July 31, 2007",
-    category: "others",
+    category: "travel",
     description: "The days were extremely hot and muggy. I could feel hot waves of air passing through my body that was very dry and humid. This summer was completely different compared to my place. It was even difficult to walk in the evening. However, the cloudy days and the fringe showers…",
     url: "https://nepalboy.github.io/Travelnew/#/post/the-end-begins",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/placeholder.svg",
@@ -408,7 +408,7 @@ export const latestStories: Story[] = [
   {
     title: "Under Shadow Of a Green Tree",
     date: "June 29, 2007",
-    category: "others",
+    category: "travel",
     description: "Most of the days were very dry and humid. The mercury goes above what we have anticipated and the shadow of green trees that were abundant around the periphery has been our humble friend for a long time. The days were very muggy and sun seems stronger than ever. As I looked…",
     url: "https://nepalboy.github.io/Travelnew/#/post/under-shadow-of-a-green-tree",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_33abba1f6c92cbcd.jpg",
@@ -416,7 +416,7 @@ export const latestStories: Story[] = [
   {
     title: "Civilization and Superiority",
     date: "May 31, 2007",
-    category: "others",
+    category: "travel",
     description: "The second longest holiday, the may holiday has started in the first week of the month. Everywhere in the town, especially in front of railway station and Bus Park students were moving with their suitcases and luggage’s. It was funny when a Chinese guy and a girl told me that…",
     url: "https://nepalboy.github.io/Travelnew/#/post/civilization-and-superiority",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_dc98cc7f7b5e9a3e.jpg",
@@ -424,7 +424,7 @@ export const latestStories: Story[] = [
   {
     title: "Placidly Quiescent",
     date: "April 30, 2007",
-    category: "others",
+    category: "travel",
     description: "When I focus my eye-lens to far edge of the hill-stations, the changes were already been able to moisturize my gray matter. The lovely-hills surrounding us have already been painted by a fresh green layer of virgin leaves. As I focus my eyes near to the surrounding there were…",
     url: "https://nepalboy.github.io/Travelnew/#/post/placidly-quiescent",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_f646248ee8cf95c4.jpg",
@@ -432,7 +432,7 @@ export const latestStories: Story[] = [
   {
     title: "The Turning Point...!",
     date: "March 31, 2007",
-    category: "others",
+    category: "travel",
     description: "It was the cold and windy but beautiful evening at Hunan Lu, the food-street of Nanjing. We were roaming around the artificial flowers that were decorated alongside the whole street with our Chinese friends in the last week of spring festival that was wrapping off very soon…",
     url: "https://nepalboy.github.io/Travelnew/#/post/the-turning-point",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_9a76ddb9a1ecfe48.jpg",
@@ -440,7 +440,7 @@ export const latestStories: Story[] = [
   {
     title: "FADED HOPE AND SILVER LINING",
     date: "February 28, 2007",
-    category: "others",
+    category: "travel",
     description: "I finished the book of Secular Humanism by Dr. Kurtz as I was eagerly waiting it with pertinent lust and desire. Certainly, it gave me a lot of pleasure and helped me to vindicate my principles and attitude of secular life. This book is the best book I have ever read in my…",
     url: "https://nepalboy.github.io/Travelnew/#/post/faded-hope-and-silver-lining",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_82ba6a3723444fd4.jpg",
@@ -448,7 +448,7 @@ export const latestStories: Story[] = [
   {
     title: "Numerical Illusion",
     date: "January 30, 2007",
-    category: "others",
+    category: "travel",
     description: "The parties to ring out 2006 have been over for almost a month and the confetti has already been cleaned away. Now it's time to look ahead to the New Year with new hopes of aspiration and school of thoughts. However, for many of us it would be nothing more than psychological…",
     url: "https://nepalboy.github.io/Travelnew/#/post/numerical-illusion",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_ebe836249c5c2faf.gif",
@@ -456,7 +456,7 @@ export const latestStories: Story[] = [
   {
     title: "Food Epiphany and Eating Etiquette",
     date: "December 31, 2006",
-    category: "others",
+    category: "travel",
     description: "The minimum temperature is below the freezing point and it accelerates to reach two digits in the mid-day. However, the cold wind will be with you most of the time that has already started to hit the inner tributaries of mind and heart both physically and psychologically.…",
     url: "https://nepalboy.github.io/Travelnew/#/post/food-epiphany-and-eating-etiquette",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_41d8eaeb76fed7bd.jpg",
@@ -464,7 +464,7 @@ export const latestStories: Story[] = [
   {
     title: "Life is Series of Unpredicted Journeys",
     date: "December 7, 2006",
-    category: "others",
+    category: "travel",
     description: "It was the beautiful morning and sun was glowing as usual. However, I could feel differences in its strength and penetration. The sun is not warmer as it used to be and the winter has already knocked us. We went to golden bridges in Qi Jiao. It was one of the cheapest markets…",
     url: "https://nepalboy.github.io/Travelnew/#/post/life-is-series-of-unpredicted-journeys",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_c4876e34612d5b7b.jpg",
@@ -472,7 +472,7 @@ export const latestStories: Story[] = [
   {
     title: "Moving to Square One",
     date: "November 6, 2006",
-    category: "others",
+    category: "travel",
     description: "The cold but soft wind has already started to blow very gently on early morning. It was fresh air I was inhaling but I could feel something more than that. I have realised that spring is nearby and it’s giving me an acknowledgement that I have a tough but exciting days ahead.…",
     url: "https://nepalboy.github.io/Travelnew/#/post/moving-to-square-one",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_3d82e5c61ade55a2.jpg",
