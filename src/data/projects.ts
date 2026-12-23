@@ -94,14 +94,6 @@ export interface Story {
 
 export const latestStories: Story[] = [
   {
-    title: "Traversing With Time",
-    date: "Dec 22, 2026",
-    category: "others",
-    description: "Personal travel stories and trekking guides from Nepal, Tanzania, and beyond. Read about my Everest Base Camp trek in the Himalayas, climbing Mount Kilimanjaro, high-altitude hiking tips, and cultural experiences from concerts to mountain villages across continents.",
-    url: "https://nepalboy.github.io/Travelnew/#/",
-    image: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXcOdgrNratZDgXqn6MfCsMopcCNVsJOISnfijo7MV1IMK6OFXACj32egHGEjj9xZbeKN0soMPUliFG9n47Q733WHO-55ARytS0rJ7HiHwyo50QkUXVrVanNl90Uxp81FyG8KK3LbA?key=RG9KWpZ8wPjWWIcXoGdZIEc4",
-  },
-  {
     title: "MedicSec",
     date: "Dec 22, 2026",
     category: "others",
