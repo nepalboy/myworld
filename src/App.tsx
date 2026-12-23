@@ -24,7 +24,6 @@ function App() {
 
         <Routes>
           <Route path="/" element={<HomePage />} />
-          <Route path="/collections" element={<CollectionsPage />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/gallery" element={<GalleryPage />} />
         </Routes>
@@ -135,58 +134,8 @@ function HomePage() {
         </div>
       </section>
 
-      <section id="projects" className="projects-section">
-        <div className="section-header">
-          <h2 className="section-title">My Collections</h2>
-          <p className="section-subtitle">
-            A showcase of my passions - travel, security, photography, and storytelling
-          </p>
-        </div>
-        <div className="projects-grid">
-          {projects.map((project, index) => (
-            <ProjectCard
-              key={index}
-              title={project.title}
-              description={project.description}
-              tags={project.tags}
-              url={project.url}
-              icon={project.icon}
-              image={project.image}
-            />
-          ))}
-        </div>
-      </section>
 
     </>
-  );
-}
-
-// Collections Page
-function CollectionsPage() {
-  return (
-    <section id="projects" className="projects-section">
-      <div className="section-header">
-        <h2 className="section-title">My Collections</h2>
-        <p className="section-subtitle">
-          A showcase of my passions - travel, security, photography, and storytelling
-        </p>
-      </div>
-
-      <div className="projects-grid">
-        {projects.map((project, index) => (
-          <ProjectCard
-            key={index}
-            title={project.title}
-            description={project.description}
-            tags={project.tags}
-            url={project.url}
-            icon={project.icon}
-            image={project.image}
-          />
-        ))}
-      </div>
-
-    </section>
   );
 }
 
