@@ -74,12 +74,6 @@ function HomePage() {
 
 
       <section className="stories-section">
-        <div className="section-header">
-          <h2 className="section-title">Latest Stories</h2>
-          <p className="section-subtitle">
-            Recent writing from the travel blog — hikes, treks, and trail notes
-          </p>
-        </div>
         <div className="stories-layout">
           <div className="stories-travel">
             <h3 className="stories-column-title">🎄 Travel</h3>
