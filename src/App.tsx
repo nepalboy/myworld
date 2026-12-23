@@ -82,22 +82,35 @@ function HomePage() {
             Recent writing from the travel blog — hikes, treks, and trail notes
           </p>
         </div>
-        <div className="stories-grid">
-          {latestStories.map((story, index) => (
-            <a
-              key={index}
-              href={story.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="story-card"
-            >
-              <img src={story.image} alt={story.title} className="story-image" loading="lazy" />
-              <h3 className="story-title">{story.title}</h3>
-              <p className="story-date">{story.date}</p>
-              <p className="story-description">{story.description}</p>
-              <span className="story-link">Read the story →</span>
-            </a>
-          ))}
+        <div className="stories-layout">
+          <div className="stories-travel">
+            <h3 className="stories-column-title">🎄 Travel</h3>
+            <div className="stories-grid-travel">
+              {latestStories.filter((s) => s.category === 'travel').map((story) => (
+                <a key={story.title} href={story.url} target="_blank" rel="noopener noreferrer" className="story-card">
+                  <img src={story.image} alt={story.title} className="story-image" loading="lazy" />
+                  <h3 className="story-title">{story.title}</h3>
+                  <p className="story-date">{story.date}</p>
+                  <p className="story-description">{story.description}</p>
+                  <span className="story-link">Read the story →</span>
+                </a>
+              ))}
+            </div>
+          </div>
+          <div className="stories-others">
+            <h3 className="stories-column-title stories-column-title-others">✨ Others</h3>
+            <div className="stories-grid-others">
+              {latestStories.filter((s) => s.category === 'others').map((story) => (
+                <a key={story.title} href={story.url} target="_blank" rel="noopener noreferrer" className="story-card story-card-others">
+                  <img src={story.image} alt={story.title} className="story-image" loading="lazy" />
+                  <h3 className="story-title">{story.title}</h3>
+                  <p className="story-date">{story.date}</p>
+                  <p className="story-description">{story.description}</p>
+                  <span className="story-link">Read the story →</span>
+                </a>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 
