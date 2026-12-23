@@ -93,6 +93,7 @@ function HomePage() {
             >
               <img src={story.image} alt={story.title} className="story-image" loading="lazy" />
               <h3 className="story-title">{story.title}</h3>
+              <p className="story-date">{story.date}</p>
               <p className="story-description">{story.description}</p>
               <span className="story-link">Read the story →</span>
             </a>
