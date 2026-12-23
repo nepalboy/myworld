@@ -352,7 +352,7 @@ export const latestStories: Story[] = [
   {
     title: "Reminiscent of Carbondale 11/12 and Inspiring : Five L",
     date: "January 6, 2013",
-    category: "others",
+    category: "travel",
     description: "Its been almost three weeks after my graduation. Graduating again after ten years!! After applying for more than 150 job applications, I started getting opportunities to have phone interviews. I had more than thirty interviews, each of them lasting almost an hour, and more…",
     url: "https://nepalboy.github.io/Travelnew/#/post/reminiscent-of-carbondale-11-12-and-inspiring-five-l",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_51f503d98390820d.jpg",
@@ -360,7 +360,7 @@ export const latestStories: Story[] = [
   {
     title: "Fall of 2012:Reinventing Myself....",
     date: "November 27, 2012",
-    category: "others",
+    category: "travel",
     description: "Light At The End of The Tunnel : source: vidomosti-ua.com Time was moving faster than ever and the life is traversing through the continuum of metamorphosis, swinging like a virtuous cycle of weather in mid-west. The change would be inherently different and complete the…",
     url: "https://nepalboy.github.io/Travelnew/#/post/fall-of-2012-reinventing-myself",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_12e23eba0dd1ea11.jpg",
@@ -368,7 +368,7 @@ export const latestStories: Story[] = [
   {
     title: "The Change.....Summer of 2012",
     date: "September 1, 2012",
-    category: "others",
+    category: "travel",
     description: "The long summer days were fading further away towards the end but were naturally gorgeous. The temperature was crazy rises hundreds for a week and cools down little in a while, taking us to and fro in a natural helm. The school and Carbondale looked utterly deserted. We made…",
     url: "https://nepalboy.github.io/Travelnew/#/post/the-change-summer-of-2012",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_07483f73f932b773.jpg",
@@ -376,7 +376,7 @@ export const latestStories: Story[] = [
   {
     title: "2012 to 2069 - The Game of Number",
     date: "April 15, 2012",
-    category: "others",
+    category: "travel",
     description: "When I pull the curtain of window in bedroom, the white snow has already covered the ground. It was the first snow of the season. We were about to leave for a trip of 2700 miles all the way to New York from Illinois. That was one of my dreams to travel all the way from…",
     url: "https://nepalboy.github.io/Travelnew/#/post/2012-to-2069-the-game-of-number",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/placeholder.svg",
@@ -384,7 +384,7 @@ export const latestStories: Story[] = [
   {
     title: "24*7*365 days – Cocktail of Past, Present, and Future.",
     date: "December 23, 2011",
-    category: "others",
+    category: "travel",
     description: "The clock ticks seamlessly for 365 days. The beautiful greenery are gone; trees are hibernating for the snow that might precipitate any time. They look insanely naked, utterly natural, and blatantly transparent.The sun loves to hide, most of the time. I didn’t realize that…",
     url: "https://nepalboy.github.io/Travelnew/#/post/24-7-365-days-cocktail-of-past-present-and-future",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/placeholder.svg",
@@ -392,7 +392,7 @@ export const latestStories: Story[] = [
   {
     title: "Fall in Carbondale",
     date: "October 10, 2011",
-    category: "others",
+    category: "travel",
     description: "The Garden of Rocks, IL is a colossal pinnacle of rock that tranquilizes the thought far beyond the horizon. As we watched the Shawnee National Forest, we can feel ourselves in the foothill of Himalayas in front of us, mesmerizing the wonderful high cliffs and rocks with…",
     url: "https://nepalboy.github.io/Travelnew/#/post/fall-in-carbondale",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_54367690e344e8b5.jpg",
@@ -400,7 +400,7 @@ export const latestStories: Story[] = [
   {
     title: "The Summer of 2011",
     date: "August 27, 2011",
-    category: "others",
+    category: "travel",
     description: "As the sun gets more hotter and the days become muggy and humid, the life in carbondale conspicuously irks in the mid-day of August. However, the greenish environment and the schools dynamics with new students keeps the city cunningly vibrant and beautiful, leaving back the…",
     url: "https://nepalboy.github.io/Travelnew/#/post/the-summer-of-2011",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_46d255b8efc22ecb.jpg",
@@ -408,7 +408,7 @@ export const latestStories: Story[] = [
   {
     title: "After Six Months....",
     date: "June 24, 2011",
-    category: "others",
+    category: "travel",
     description: "The days have already started to creep, inherently long and dry, explicitly muggy and humid, life seem to freeze in the mid-day and waiting for more severe hot weather to experience. The hot weather has puffy effect in the life-style of an individual compelling them to stay…",
     url: "https://nepalboy.github.io/Travelnew/#/post/after-six-months",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/placeholder.svg",
@@ -416,7 +416,7 @@ export const latestStories: Story[] = [
   {
     title: "The Wind Moves On..........",
     date: "May 14, 2011",
-    category: "others",
+    category: "travel",
     description: "It was blatantly a horrifying and a thrilling experience when tornado was about to hit the Carbondale. As usual I used to hear the Tornado warning siren every Tuesday in the school and used to be curious of its importance and its existence in the beginning. The tornado passed…",
     url: "https://nepalboy.github.io/Travelnew/#/post/the-wind-moves-on",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/placeholder.svg",
@@ -424,7 +424,7 @@ export const latestStories: Story[] = [
   {
     title: "After 100 Days",
     date: "April 3, 2011",
-    category: "others",
+    category: "travel",
     description: "It’s been more than hundred days now. Life keeps moving faster than before, conspicuously with the insignia of hope and ambitions flying higher and faster than ever. The school keeps on making me busy and I was moving vividly in the vicinity of indulgent philosophy towards…",
     url: "https://nepalboy.github.io/Travelnew/#/post/after-100-days",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/placeholder.svg",
@@ -432,7 +432,7 @@ export const latestStories: Story[] = [
   {
     title: "After One Month",
     date: "February 4, 2011",
-    category: "others",
+    category: "travel",
     description: "The change is inevitable. The change in life, the weather, the need, the perceptions and even ideologies changes with time although it has not been reflected so much inside and outside. It has been more than a month in Carbondale and still I am wondering about my past life…",
     url: "https://nepalboy.github.io/Travelnew/#/post/after-one-month",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/placeholder.svg",
@@ -440,7 +440,7 @@ export const latestStories: Story[] = [
   {
     title: "Transition I",
     date: "January 3, 2011",
-    category: "others",
+    category: "travel",
     description: "Even after traveling thousands of miles, the transition continues. I was really worried abut my long and hectic travel as I have to travel more than thirty six hours. Traveling for the first time in plane was fun after that it has always been the pain in an ass. The military…",
     url: "https://nepalboy.github.io/Travelnew/#/post/transition-i",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_586ffe95237b293d.jpg",
@@ -448,7 +448,7 @@ export const latestStories: Story[] = [
   {
     title: "TRANSITION",
     date: "November 16, 2010",
-    category: "others",
+    category: "travel",
     description: "After working for 3028 days in Nepalese Army, I am getting honorable discharge from the Military. It was my choice. I started the career in military at the time when the insurgency was at climax. I still remember the General lauding us during our appointment procession for…",
     url: "https://nepalboy.github.io/Travelnew/#/post/transition",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_a1b466ab9b31e0f3.gif",
