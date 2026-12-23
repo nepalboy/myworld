@@ -1,0 +1,350 @@
+<style>
+.miami-cruise{max-width:780px;margin:0 auto;line-height:1.65;color:#1c2b30;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.miami-cruise h1{font-family:Georgia,serif;font-size:2.2rem;line-height:1.15;margin:0 0 10px}
+.miami-cruise .meta{color:#0b5a6b;font-weight:700;margin:0 0 12px}
+.miami-cruise .day{margin:36px 0}
+.miami-cruise .date{color:#0b5a6b;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:.85rem;margin:0}
+.miami-cruise h2{font-family:Georgia,serif;font-size:1.6rem;margin:4px 0 12px}
+.miami-cruise img{max-width:100%;height:auto;border-radius:10px;display:block}
+.miami-cruise figure{margin:16px 0}
+.miami-cruise figcaption{font-size:.9rem;color:#4c5f66;margin-top:6px}
+.miami-cruise .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.miami-cruise .album{margin:16px 0}
+</style>
+<div class="miami-cruise">
+      <header class="intro">
+        <h1>Navigating Eastern Caribbean on Icon of the Seas</h1>
+        <p class="meta">Miami &amp; the Eastern Caribbean · November 20–29, 2026</p>
+        <p>Many of us flew from Northern and Southern California to Miami for this reunion cruise, planned last year. We flew in the Friday before Thanksgiving and got on Royal Caribbean's Icon of the Seas for a week. St. Maarten, St. Thomas, a day at CocoCay, and Thanksgiving somewhere out in the ocean. It was a long wait after we bought the tickets — we booked on December 5, 2025, almost a full year before we sailed. We were very excited for this journey — our first cruise since the one three years ago, out of Los Angeles on Royal Caribbean's Navigator of the Seas, down to Puerto Vallarta and Cabo.</p>
+      </header>
+
+      <article class="day" id="nov20">
+        <div class="day-head">
+          <p class="date">Day 1 · Friday, November 20</p>
+          <h2>Flying to Miami</h2>
+        </div>
+        <p>Our flight out of San Diego left around lunchtime. It was supposed to be a straight shot to Miami, but as usual the plane was late — we got diverted through Dallas on the way and didn't reach Miami until after midnight. We rushed to the hotel and got inside; it was too late to find a good restaurant.</p>
+        <p>Ryan didn't mind any of it. He had his book.</p>
+        <figure class="photo">
+          <button type="button" aria-label="View full screen: Leaving San Diego">
+            <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov20-flying-to-miami/01-wing-over-san-diego.jpg" alt="Leaving San Diego — view from the airplane window over the city and bay" loading="lazy" width="960" height="1280" />
+          </button>
+          <figcaption>Leaving San Diego</figcaption>
+        </figure>
+        <figure class="photo">
+          <button type="button" aria-label="View full screen: In-flight reading">
+            <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov20-flying-to-miami/02-wimpy-kid-on-the-plane.jpg" alt="A copy of Diary of a Wimpy Kid: Fight or Flight resting on an airplane seat" loading="lazy" width="960" height="1280" />
+          </button>
+          <figcaption>In-flight reading: Diary of a Wimpy Kid — Fight or Flight. Fitting.</figcaption>
+        </figure>
+        <p>We stayed the night at a hotel in Brickell, close to the port.</p>
+      </article>
+
+      <article class="day" id="nov21">
+        <div class="day-head">
+          <p class="date">Day 2 · Saturday, November 21</p>
+          <h2>Boarding day</h2>
+        </div>
+        <p>We checked out of the hotel, took an Uber down to the port, and walked onto the biggest ship any of us has ever been on. Found our room on Deck 8, found the food, and that was most of the day — just figuring out where everything is. And huge is the word for this boat: Icon of the Seas is the largest cruise ship in the world — 248,663 gross tons, about 1,198 feet long, with 20 decks. Built by Meyer Turku in Finland, she entered service in January 2024 and was christened in Miami by Lionel Messi. She carries 5,610 passengers at double occupancy — up to 7,600 when every berth is filled — looked after by a crew of 2,350. Add it up and there can be nearly 10,000 people on board.</p>
+        <p>The ship sailed that evening. And here is the thing we couldn't get over: our stateroom attendant was from Nepal. There are only six or seven Nepali workers among the entire crew. Do the math — 7 out of 2,350 crew is about 0.3%, roughly a 1-in-336 chance that the person looking after our room would be one of them. We were very hungry that evening, and amazed by the buffet — everything from Italian to Indian to a variety of international foods.</p>
+      </article>
+
+      <article class="day" id="nov22">
+        <div class="day-head">
+          <p class="date">Day 3 · Sunday, November 22</p>
+          <h2>First sea day</h2>
+        </div>
+        <p>It was the first sea day. The sky stayed gray most of the day, so the pool deck was quiet. No plan, really. Walk around, eat, look at the water, repeat. It was fun to see how much people love the water even on a gray day — and beautiful, and a little amazing, to see the big ocean and a small ship in the middle of it.</p>
+        <figure class="photo">
+          <button type="button" aria-label="View full screen: Pool deck on a sea day">
+            <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov22-sea-day/01-pool-deck.jpg" alt="The ship's aft pool deck and the open ocean under gray skies" loading="lazy" width="960" height="1280" />
+          </button>
+          <figcaption>Pool deck on a sea day</figcaption>
+        </figure>
+      </article>
+
+      <article class="day" id="nov23">
+        <div class="day-head">
+          <p class="date">Day 4 · Monday, November 23</p>
+          <h2>Second sea day</h2>
+        </div>
+        <p>The weather cleared up. We ended up at the sports court on the top deck for a while, and by evening the light over the slide tower looked like this. I also played soccer — it was fun, but a very competitive game.</p>
+        <figure class="photo">
+          <button type="button" aria-label="View full screen: Sports court on deck">
+            <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov23-sea-day/01-sports-court.jpg" alt="The colorful sports court on the top deck, with the ocean beyond the netting" loading="lazy" width="960" height="720" />
+          </button>
+          <figcaption>Sports court on deck</figcaption>
+        </figure>
+        <figure class="photo">
+          <button type="button" aria-label="View full screen: The slide tower at sunset">
+            <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov23-sea-day/02-slide-tower-sunset.jpg" alt="The brightly painted slide tower and funnel against a clear evening sky" loading="lazy" width="960" height="720" />
+          </button>
+          <figcaption>The slide tower at sunset</figcaption>
+        </figure>
+      </article>
+
+      <article class="day" id="nov24">
+        <div class="day-head">
+          <p class="date">Day 5 · Tuesday, November 24</p>
+          <h2>St. Maarten</h2>
+        </div>
+        <p>St. Maarten was a beach day. We got chairs on the beach at Great Bay in Philipsburg, took a taxi ride, and stayed in the water for a long time. The ships sit right there in the bay behind you, and there were other huge ships docked in the port too. A little about the island: the whole island is just 34 square miles (87 km²), and it is the smallest landmass in the world shared by two countries. France and the Netherlands have divided it since 1648, roughly 60/40 — French Saint-Martin (20 sq mi) in the north, and Dutch Sint Maarten (13 sq mi), where Philipsburg is, in the south. About 74,000 people live on the island, a mix of Afro-Caribbean, French, Dutch, Indian and many other communities — you hear English, French, Dutch, Spanish and Creole all in the same day. Columbus sighted the island in 1493, on the feast day of St. Martin of Tours — which is where the name comes from — and claimed it for Spain; the Dutch arrived in 1631 for its salt deposits. In 2017 Hurricane Irma damaged or destroyed around 90% of its buildings, and the island has rebuilt itself around tourism since. It is known as “The Friendly Island.”</p>
+        <figure class="photo">
+          <button type="button" aria-label="View full screen: The beach and the bay">
+            <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov24-st-maarten/03-beach-and-bay.jpg" alt="Great Bay beach in Philipsburg — sand, swimmers, jet skis and green hills" loading="lazy" width="960" height="720" />
+          </button>
+          <figcaption>The beach and the bay</figcaption>
+        </figure>
+        <p>Lunch was the surprise of the day — we found a Nepali restaurant, Newa Chopstix, in the middle of the Caribbean. Their sign says "an authentic flavor from the Himalayas to the Caribbean," which is exactly right. But we waited for some time and nobody responded, so we had to leave.</p>
+        <p>Three ships were in port with us. Back on board that night, we watched Aqua Action in the AquaDome — divers and aerial performers over a pool. It was one of the best shows we watched on the ship — unlike the adult comedy show, which was literally trash to me. Hard to photograph. Worth seeing.</p>
+        <figure class="photo">
+          <button type="button" aria-label="View full screen: Aqua Action! in the AquaDome">
+            <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov24-st-maarten/07-aqua-show-blue.jpg" alt="Aerial performers in the AquaDome during Aqua Action!, lit in blue and purple" loading="lazy" width="960" height="1280" />
+          </button>
+          <figcaption>Aqua Action! in the AquaDome</figcaption>
+        </figure>
+        <div class="album">
+          <h3>Album — more from St. Maarten</h3>
+          <div class="grid">
+            <figure class="photo">
+              <button type="button" aria-label="View full screen: Beach chairs in Philipsburg">
+                <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov24-st-maarten/01-beach-chairs.jpg" alt="Relaxing on a beach lounger in Philipsburg, with a cruise ship anchored in the bay" loading="lazy" width="960" height="1280" />
+              </button>
+              <figcaption>Beach chairs in Philipsburg</figcaption>
+            </figure>
+            <figure class="photo">
+              <button type="button" aria-label="View full screen: Swimming in the bay">
+                <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov24-st-maarten/02-swimming.jpg" alt="Swimming in the clear turquoise water of the bay" loading="lazy" width="960" height="1280" />
+              </button>
+              <figcaption>Swimming in the bay</figcaption>
+            </figure>
+            <figure class="photo">
+              <button type="button" aria-label="View full screen: Newa Chopstix">
+                <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov24-st-maarten/04-newa-chopstix.jpg" alt="Inside Newa Chopstix restaurant, with its sign reading 'an authentic flavor from the Himalayas to the Caribbean'" loading="lazy" width="960" height="1280" />
+              </button>
+              <figcaption>Newa Chopstix — Himalayan flavors in the Caribbean</figcaption>
+            </figure>
+            <figure class="photo">
+              <button type="button" aria-label="View full screen: Three ships in port at sailaway">
+                <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov24-st-maarten/05-three-ships-sailaway.jpg" alt="Three cruise ships side by side in port at dusk" loading="lazy" width="960" height="1280" />
+              </button>
+              <figcaption>Three ships in port at sailaway</figcaption>
+            </figure>
+            <figure class="photo">
+              <button type="button" aria-label="View full screen: Sailaway from St. Maarten">
+                <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov24-st-maarten/06-sailaway-from-deck.jpg" alt="Looking down from the top deck at sailaway, with the other cruise ships still in port at Philipsburg" loading="lazy" width="960" height="720" />
+              </button>
+              <figcaption>Sailaway from St. Maarten</figcaption>
+            </figure>
+            <figure class="photo">
+              <button type="button" aria-label="View full screen: Aqua Action! in the AquaDome, red">
+                <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov24-st-maarten/08-aqua-show-red.jpg" alt="The AquaDome waterfall and stage during Aqua Action!, lit in red" loading="lazy" width="960" height="1280" />
+              </button>
+              <figcaption>Aqua Action! in the AquaDome</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <article class="day" id="nov25">
+        <div class="day-head">
+          <p class="date">Day 6 · Wednesday, November 25</p>
+          <h2>St. Thomas and Magens Bay</h2>
+        </div>
+        <p>In St. Thomas we did what most people do — flipped through the island guide, picked Magens Bay, and went. The guide prints the taxi rates right next to the map, which helps. For the first time in the ocean, I felt like I could really swim for a while. The houses up on top of the mountain look cool — like bungalows spread across the hillside. A bit about the island itself: St. Thomas is 32 square miles (83 km²), with about 42,000 people (2020 census). The Danes settled it in 1672 and it stayed Danish for almost 250 years — its capital and port, Charlotte Amalie, is named for a Danish queen — until the United States bought it, along with St. John and St. Croix, from Denmark for $25 million in gold in 1917, during the First World War.</p>
+        <p>Magens Bay is calm and easy. Shallow water, palm trees, nowhere to be. Good for just floating around.</p>
+        <figure class="photo">
+          <button type="button" aria-label="View full screen: Magens Bay">
+            <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov25-st-thomas/03-magens-bay.jpg" alt="Magens Bay beach — palm trees, white sand and calm blue water" loading="lazy" width="960" height="720" />
+          </button>
+          <figcaption>Magens Bay</figcaption>
+        </figure>
+        <p>Dinner back on the ship was at Izumi — sushi and nigiri, with the teppanyaki grill going behind us. We chose this Japanese restaurant today and it was really good. They also took nice photos of us and put together a paid album — well worth it.</p>
+        <figure class="photo">
+          <button type="button" aria-label="View full screen: Dinner at Izumi">
+            <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov25-st-thomas/05-izumi-dinner.jpg" alt="Sushi and nigiri on the table at Izumi, with the teppanyaki grill behind" loading="lazy" width="960" height="720" />
+          </button>
+          <figcaption>Dinner at Izumi</figcaption>
+        </figure>
+        <div class="album">
+          <h3>Album — more from St. Thomas</h3>
+          <div class="grid">
+            <figure class="photo">
+              <button type="button" aria-label="View full screen: St. Thomas island map and taxi rates">
+                <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov25-st-thomas/01-island-map.jpg" alt="A St. Thomas island guide open to the island map and taxi rates" loading="lazy" width="960" height="1280" />
+              </button>
+              <figcaption>St. Thomas island map and taxi rates</figcaption>
+            </figure>
+            <figure class="photo">
+              <button type="button" aria-label="View full screen: Picking a beach from the island guide">
+                <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov25-st-thomas/02-local-beaches.jpg" alt="The island guide's Local Beaches page — Magens Bay, Smith Bay, Sapphire and Coki beaches" loading="lazy" width="960" height="1280" />
+              </button>
+              <figcaption>Picking a beach from the island guide</figcaption>
+            </figure>
+            <figure class="photo">
+              <button type="button" aria-label="View full screen: Leaving St. Thomas">
+                <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov25-st-thomas/04-leaving-st-thomas.jpg" alt="Open sea and distant islands from the ship's railing after leaving St. Thomas" loading="lazy" width="960" height="720" />
+              </button>
+              <figcaption>Leaving St. Thomas</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <article class="day" id="nov26">
+        <div class="day-head">
+          <p class="date">Day 7 · Thursday, November 26</p>
+          <h2>Thanksgiving at sea</h2>
+        </div>
+        <p>Thanksgiving on a ship is a strange and nice thing. There is a giant inflatable turkey in the atrium. The crew dressed up, and we got a selfie with them in the promenade. They also had a Thanksgiving show, which was awesome — the turkey running away, and the chef running after the turkey.</p>
+        <p>No cooking. No dishes. I'd do it again.</p>
+        <figure class="photo">
+          <button type="button" aria-label="View full screen: Thanksgiving onboard">
+            <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov26-thanksgiving/01-happy-thanksgiving.jpg" alt="A giant inflatable 'Happy Thanksgiving' turkey in the ship's atrium" loading="lazy" width="960" height="1280" />
+          </button>
+          <figcaption>Thanksgiving onboard</figcaption>
+        </figure>
+        <figure class="photo">
+          <button type="button" aria-label="View full screen: Thanksgiving onboard — selfie with the crew">
+            <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov26-thanksgiving/02-thanksgiving-selfie.jpg" alt="A Thanksgiving selfie with crew members in costume under rainbow lights in the ship's promenade" loading="lazy" width="960" height="1280" />
+          </button>
+          <figcaption>Thanksgiving onboard — selfie with the crew</figcaption>
+        </figure>
+      </article>
+
+      <article class="day" id="nov27">
+        <div class="day-head">
+          <p class="date">Day 8 · Friday, November 27</p>
+          <h2>Perfect Day at CocoCay</h2>
+        </div>
+        <p>CocoCay is Royal Caribbean's private island, and the day there is built around doing very little. Off the pier, past the sand sculpture, into the water. A little history: the island's real name is Little Stirrup Cay, one of the Berry Islands in the Bahamas, about 55 miles north of Nassau. It is small — less than a mile long from east to west and less than 480 yards wide, around 125 acres — with a permanent population of just 38 at the last census. Royal Caribbean took over the island's lease in 1988, and in 2019 it spent $250 million remaking it and renaming it Perfect Day at CocoCay.</p>
+        <figure class="photo">
+          <button type="button" aria-label="View full screen: CocoCay sand sculpture">
+            <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov27-cococay/02-sand-sculpture.jpg" alt="A sand sculpture of sea turtles, dolphins and a stingray carved with 'Perfect Day CocoCay', under palm trees" loading="lazy" width="960" height="1280" />
+          </button>
+          <figcaption>CocoCay sand sculpture</figcaption>
+        </figure>
+        <p>We took the required photos at the Perfect Day sign. The water really is the color in these pictures. We also played volleyball and roamed around the island, and met another Nepali-speaking folk from Darjeeling, who was really cool.</p>
+        <figure class="photo">
+          <button type="button" aria-label="View full screen: At the Perfect Day sign">
+            <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov27-cococay/06-kids-at-frame.jpg" alt="Posing at the 'Perfect Day at CocoCay' sign on the beach, with rows of loungers and umbrellas" loading="lazy" width="960" height="720" />
+          </button>
+          <figcaption>At the Perfect Day sign</figcaption>
+        </figure>
+        <div class="album">
+          <h3>Album — more from CocoCay</h3>
+          <div class="grid">
+            <figure class="photo">
+              <button type="button" aria-label="View full screen: The view from the pier">
+                <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov27-cococay/01-ocean-from-pier.jpg" alt="Turquoise ocean and wispy clouds seen from the pier at CocoCay" loading="lazy" width="960" height="1280" />
+              </button>
+              <figcaption>The view from the pier</figcaption>
+            </figure>
+            <figure class="photo">
+              <button type="button" aria-label="View full screen: Beach umbrellas at CocoCay">
+                <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov27-cococay/03-beach-umbrellas.jpg" alt="Blue-and-white beach umbrellas, loungers and a lone palm tree on the sand at CocoCay" loading="lazy" width="960" height="1280" />
+              </button>
+              <figcaption>Beach umbrellas at CocoCay</figcaption>
+            </figure>
+            <figure class="photo">
+              <button type="button" aria-label="View full screen: On the beach at CocoCay">
+                <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov27-cococay/04-on-the-beach.jpg" alt="Standing on the beach at CocoCay with the overwater cabanas behind" loading="lazy" width="960" height="1280" />
+              </button>
+              <figcaption>On the beach at CocoCay</figcaption>
+            </figure>
+            <figure class="photo">
+              <button type="button" aria-label="View full screen: A sandy path on the island">
+                <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov27-cococay/05-sandy-path.jpg" alt="A white sandy path winding through green island foliage" loading="lazy" width="960" height="1280" />
+              </button>
+              <figcaption>A sandy path on the island</figcaption>
+            </figure>
+            <figure class="photo">
+              <button type="button" aria-label="View full screen: Perfect Day at CocoCay">
+                <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov27-cococay/07-perfect-day-frame.jpg" alt="Posing inside the 'Perfect Day at CocoCay' photo frame on the beach" loading="lazy" width="960" height="1280" />
+              </button>
+              <figcaption>Perfect Day at CocoCay</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <article class="day" id="nov28">
+        <div class="day-head">
+          <p class="date">Day 9 · Saturday, November 28</p>
+          <h2>Miami and the FIFA Museum</h2>
+        </div>
+        <p>Off the ship in the morning, and one more night in Miami. In the afternoon we went to the FIFA Museum exhibition at the Freedom Tower. For a soccer family, this was the right call.</p>
+        <figure class="photo">
+          <button type="button" aria-label="View full screen: The wall of national team jerseys">
+            <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov28-miami/01-jersey-wall.jpg" alt="A long wall covered with national team jerseys from around the world at the FIFA Museum" loading="lazy" width="960" height="1280" />
+          </button>
+          <figcaption>The wall of national team jerseys</figcaption>
+        </figure>
+        <p>There's a wall of national team jerseys that goes on and on, and soccer balls from every era hanging from the ceiling — handmade ones next to World Cup match balls. One of the balls in that display is from Nepal.</p>
+        <figure class="photo">
+          <button type="button" aria-label="View full screen: Soccer balls through the ages">
+            <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov28-miami/02-hanging-balls.jpg" alt="Soccer balls from different eras hanging from the ceiling, from handmade balls to modern match balls" loading="lazy" width="960" height="1280" />
+          </button>
+          <figcaption>Soccer balls through the ages</figcaption>
+        </figure>
+        <p>Ryan worked his way through the FIFA Universe wall. We stayed longer than we planned.</p>
+        <div class="album">
+          <h3>Album — more from the FIFA Museum</h3>
+          <div class="grid">
+            <figure class="photo">
+              <button type="button" aria-label="View full screen: USA No. 15 on display">
+                <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov28-miami/03-usa-jersey-15.jpg" alt="The USA women's national team No. 15 jersey in a lit display case" loading="lazy" width="960" height="1280" />
+              </button>
+              <figcaption>USA No. 15 on display</figcaption>
+            </figure>
+            <figure class="photo">
+              <button type="button" aria-label="View full screen: At the USA No. 15 jersey">
+                <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov28-miami/04-selfie-usa-jersey.jpg" alt="A selfie in front of the USA No. 15 jersey display" loading="lazy" width="960" height="1280" />
+              </button>
+              <figcaption>At the USA No. 15 jersey</figcaption>
+            </figure>
+            <figure class="photo">
+              <button type="button" aria-label="View full screen: The ball display — including one from Nepal">
+                <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov28-miami/05-ball-labels.jpg" alt="Labels for the hanging ball display — Zambia, Nepal, Zimbabwe, Denmark and the 1970 World Cup ball" loading="lazy" width="960" height="1280" />
+              </button>
+              <figcaption>The ball display — including one from Nepal</figcaption>
+            </figure>
+            <figure class="photo">
+              <button type="button" aria-label="View full screen: The FIFA Universe wall">
+                <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov28-miami/06-fifa-universe.jpg" alt="Touching the interactive FIFA Universe wall of glowing blue screens" loading="lazy" width="960" height="720" />
+              </button>
+              <figcaption>The FIFA Universe wall</figcaption>
+            </figure>
+            <figure class="photo">
+              <button type="button" aria-label="View full screen: The first World Cup, Uruguay 1930">
+                <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov28-miami/07-1930-world-cup.jpg" alt="The 1930 display — Uruguay, hosts and champions, beat Argentina 4–2 in the first World Cup final" loading="lazy" width="960" height="1280" />
+              </button>
+              <figcaption>The first World Cup, Uruguay 1930</figcaption>
+            </figure>
+            <figure class="photo">
+              <button type="button" aria-label="View full screen: Women's World Cup champions">
+                <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov28-miami/08-womens-champions.jpg" alt="The FIFA Women's World Cup champions wall — USA, Germany, Japan, Norway and Spain with their title years" loading="lazy" width="960" height="1280" />
+              </button>
+              <figcaption>Women's World Cup champions</figcaption>
+            </figure>
+            <figure class="photo">
+              <button type="button" aria-label="View full screen: The Freedom Tower, home of the exhibition">
+                <img src="https://www.nepaliboy.com/images/miami-cruise-2026/nov28-miami/09-freedom-tower.jpg" alt="The ornate stone entrance of Miami's Freedom Tower, with a 'Museum Open' sign outside" loading="lazy" width="960" height="1280" />
+              </button>
+              <figcaption>The Freedom Tower, home of the exhibition</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <article class="day" id="nov29">
+        <div class="day-head">
+          <p class="date">Day 10 · Sunday, November 29</p>
+          <h2>Flying home</h2>
+        </div>
+        <p>Early flight home, Miami to San Diego. It landed about an hour and a half late, which felt about right — the flights bookended this trip with delays on both ends. What a coincidence — but then, we were flying home on the Sunday after Thanksgiving, the busiest travel day of the year: the TSA expected to screen more than 3 million people at U.S. airports that day alone, out of about 17.6 million over the Thanksgiving period, and AAA counted some 81.5 million Thanksgiving travelers in all. Once we landed, we rushed to one of the Nepali restaurants in town and had our lunch there — fantastic, after so many days away.</p>
+        <p>It was an awesome trip. Now the next countdown begins… 9 8 7 6 5 4 3 2 1</p>
+      </article>
+
+      <p class="end-note"><strong>Still to add</strong> — photos for boarding day (Nov 21) and the flight home (Nov 29), once I dig them up.</p>
+    </div>
