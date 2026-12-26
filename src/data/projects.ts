@@ -152,6 +152,14 @@ export const latestStories: Story[] = [
     image: "/profile-photo.jpg",
   },
   {
+    title: "Mount Woodson — Dec 26, 2026 Hike",
+    date: "Dec 26, 2026",
+    category: "travel",
+    description: "Potato Chip Rock is the popular name. The mountain itself is literally Mount Woodson. A very wet trail after the rain, three eagles overhead, a busy friendly trail, and a summit 360 arrow-mapped peak by peak — ocean west, Iron Mountain due south. The rock that looked broken from below was intact at the top. 8 miles, 2,000 feet of gain, 3 hours 32 minutes, ending with fishing people and black dogs swimming in Lake Poway.",
+    url: "https://www.nepaliboy.com/mount-woodson/",
+    image: "/images/mount-woodson-summit.jpg",
+  },
+  {
     title: "Hot Springs Mountain — Dec 20, 2026 Hike",
     date: "Dec 20, 2026",
     category: "travel",

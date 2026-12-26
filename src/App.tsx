@@ -39,7 +39,7 @@ function App() {
         <footer className="footer">
           <div className="footer-content">
             <p>&copy; 2026 Nepaliboy.com — Ravi Dhungel. Stories on Nepal travel, Himalayan trekking, medical device cybersecurity, photography, immigration, and San Diego life.</p>
-            <p className="footer-meta">Last updated: December 22, 2026 | San Diego</p>
+            <p className="footer-meta">Last updated: December 26, 2026 | San Diego</p>
             <div className="footer-links">
               <a href="https://nepalboy.github.io/Travelnew/#/" target="_blank" rel="noopener noreferrer" className="footer-link">
                 Travel Blog
