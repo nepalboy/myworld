@@ -63,7 +63,7 @@ figcaption b{color:var(--ink)}
 .pano{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:26px;display:grid;grid-template-columns:280px 1fr;gap:28px;align-items:center}
 .pano h3{font-size:1.45rem;margin-bottom:8px}
 .pano p{margin:0 0 12px}
-.compass{width:100%;max-width:280px;height:auto;display:block;margin:0 auto}
+.compass{width:100%;max-width:380px;height:auto;display:block;margin:0 auto}
 .bearings{list-style:none;margin:14px 0 0;padding:0;font:14.5px/1.5 system-ui,sans-serif}
 .bearings li{display:flex;justify-content:space-between;gap:14px;padding:7px 0;border-top:1px solid var(--line)}
 .bearings b{color:var(--green);white-space:nowrap}
@@ -188,50 +188,68 @@ footer .src{font:12.5px system-ui,sans-serif;font-style:normal;margin-top:14px}
     </div>
 
     <div class="pano" style="margin-top:26px">
-      <svg class="compass" viewBox="0 0 280 280" role="img" aria-label="Compass rose centered on Mount Woodson with bearings to surrounding peaks">
-        <circle cx="140" cy="140" r="128" fill="none" stroke="var(--line)" stroke-width="2"/>
-        <circle cx="140" cy="140" r="96" fill="none" stroke="var(--line)" stroke-width="1"/>
+      <svg class="compass" viewBox="0 0 400 360" role="img" aria-label="Compass rose centered on Mount Woodson, 2,896 feet, with bearings and elevations of surrounding peaks: Palomar Mountain 6,142 feet at 15 degrees, Hot Springs Mountain 6,533 feet at 47 degrees, Volcan Mountain 5,353 feet at 61 degrees, Cuyamaca Peak 6,512 feet at 102 degrees, Iron Mountain 2,696 feet at 178 degrees, Cowles Mountain 1,591 feet at 194 degrees, Mount Soledad 823 feet at 233 degrees, Black Mountain 1,552 feet at 261 degrees">
+        <circle cx="200" cy="180" r="108" fill="none" stroke="var(--line)" stroke-width="2"/>
+        <circle cx="200" cy="180" r="80" fill="none" stroke="var(--line)" stroke-width="1"/>
         <g stroke="var(--muted)" stroke-width="1.5">
-          <line x1="140" y1="18" x2="140" y2="262"/>
-          <line x1="18" y1="140" x2="262" y2="140"/>
-          <line x1="54" y1="54" x2="226" y2="226" opacity=".45"/>
-          <line x1="226" y1="54" x2="54" y2="226" opacity=".45"/>
+          <line x1="200" y1="78" x2="200" y2="282"/>
+          <line x1="98" y1="180" x2="302" y2="180"/>
+          <line x1="128" y1="108" x2="272" y2="252" opacity=".45"/>
+          <line x1="272" y1="108" x2="128" y2="252" opacity=".45"/>
         </g>
         <g stroke="var(--red)" stroke-width="2.5">
-          <line x1="168" y1="36" x2="173" y2="18"/>
-          <line x1="219" y1="66" x2="232" y2="54"/>
-          <line x1="234" y1="88" x2="250" y2="79"/>
-          <line x1="246" y1="162" x2="263" y2="166"/>
-          <line x1="144" y1="248" x2="144" y2="266"/>
-          <line x1="114" y1="245" x2="110" y2="262"/>
-          <line x1="54" y1="205" x2="39" y2="216"/>
-          <line x1="32" y1="153" x2="14" y2="151"/>
+          <line x1="228" y1="76" x2="231" y2="64"/>
+          <line x1="279" y1="106" x2="288" y2="98"/>
+          <line x1="294" y1="128" x2="305" y2="122"/>
+          <line x1="306" y1="202" x2="317" y2="205"/>
+          <line x1="204" y1="288" x2="204" y2="300"/>
+          <line x1="174" y1="285" x2="171" y2="296"/>
+          <line x1="114" y1="245" x2="104" y2="252"/>
+          <line x1="93" y1="197" x2="81" y2="199"/>
         </g>
-        <polygon points="140,26 150,140 140,122 130,140" fill="var(--red)"/>
-        <polygon points="140,254 150,140 140,158 130,140" fill="var(--muted)" opacity=".55"/>
-        <circle cx="140" cy="140" r="7" fill="var(--green)"/>
-        <g font-family="system-ui,sans-serif" font-weight="700" font-size="17" fill="var(--ink)" text-anchor="middle">
-          <text x="140" y="16">N</text>
-          <text x="270" y="146">E</text>
-          <text x="140" y="276">S</text>
-          <text x="12" y="146">W</text>
+        <polygon points="200,86 210,180 200,162 190,180" fill="var(--red)"/>
+        <polygon points="200,274 210,180 200,198 190,180" fill="var(--muted)" opacity=".55"/>
+        <circle cx="200" cy="180" r="7" fill="var(--green)"/>
+        <g font-family="system-ui,sans-serif" font-weight="700" font-size="16" fill="var(--ink)" text-anchor="middle">
+          <text x="200" y="66">N</text>
+          <text x="318" y="186">E</text>
+          <text x="200" y="306">S</text>
+          <text x="84" y="186">W</text>
         </g>
-        <text x="140" y="172" font-family="Lora,serif" font-size="13.5" fill="var(--muted)" text-anchor="middle">Mount Woodson</text>
-        <text x="140" y="189" font-family="system-ui,sans-serif" font-size="11.5" fill="var(--muted)" text-anchor="middle">~2,900 ft</text>
+        <text x="200" y="212" font-family="Lora,serif" font-size="13.5" fill="var(--muted)" text-anchor="middle">Mount Woodson</text>
+        <text x="200" y="229" font-family="system-ui,sans-serif" font-size="11.5" fill="var(--muted)" text-anchor="middle">2,896 ft</text>
+        <g font-family="system-ui,sans-serif" font-size="11" fill="var(--ink)">
+          <text x="239" y="30" text-anchor="middle" font-weight="700">Palomar Mt</text>
+          <text x="239" y="44" text-anchor="middle" fill="var(--muted)">6,142 ft · 15°</text>
+          <text x="296" y="82" text-anchor="start" font-weight="700">Hot Springs Mt</text>
+          <text x="296" y="96" text-anchor="start" fill="var(--muted)">6,533 ft · 47°</text>
+          <text x="312" y="120" text-anchor="start" font-weight="700">Volcan Mt</text>
+          <text x="312" y="134" text-anchor="start" fill="var(--muted)">5,353 ft · 61°</text>
+          <text x="340" y="206" text-anchor="middle" font-weight="700">Cuyamaca Pk</text>
+          <text x="340" y="220" text-anchor="middle" fill="var(--muted)">6,512 ft · 102°</text>
+          <text x="212" y="322" text-anchor="middle" font-weight="700">Iron Mt</text>
+          <text x="212" y="336" text-anchor="middle" fill="var(--muted)">2,696 ft · 178°</text>
+          <text x="152" y="316" text-anchor="middle" font-weight="700">Cowles Mt</text>
+          <text x="152" y="330" text-anchor="middle" fill="var(--muted)">1,591 ft · 194°</text>
+          <text x="92" y="268" text-anchor="end" font-weight="700">Mt Soledad</text>
+          <text x="92" y="282" text-anchor="end" fill="var(--muted)">823 ft · 233°</text>
+          <text x="72" y="196" text-anchor="end" font-weight="700">Black Mt</text>
+          <text x="72" y="210" text-anchor="end" fill="var(--muted)">1,552 ft · 261°</text>
+        </g>
       </svg>
       <div>
         <h3>Every peak, by bearing</h3>
-        <p>Red ticks on the compass, measured from the summit fix at 12:39 PM. Turn a full circle up there and this is what is in each direction — so looking at the pictures, we can say which mountain is which.</p>
+        <p>Red ticks on the compass, measured from the summit fix at 12:39 PM — each mountain labeled with its elevation. Turn a full circle up there and this is what is in each direction — so looking at the pictures, we can say which mountain is which.</p>
         <ul class="bearings">
-          <li><span>Palomar Mountain</span><b>15° · 25 mi</b></li>
-          <li><span>Hot Springs Mountain</span><b>47° · 31 mi</b></li>
-          <li><span>Volcan Mountain</span><b>61° · 25 mi</b></li>
-          <li><span>Cuyamaca Peak</span><b>102° · 22 mi</b></li>
-          <li><span>Iron Mountain</span><b>178° · 2.1 mi</b></li>
-          <li><span>Cowles Mountain</span><b>194° · 14 mi</b></li>
-          <li><span>Mount Soledad / coast</span><b>233° · 20 mi</b></li>
-          <li><span>Black Mountain</span><b>261° · 8.7 mi</b></li>
-          <li><span>Lake Poway trailhead</span><b>265° · 2.3 mi</b></li>
+          <li><span>Palomar Mountain · 6,142 ft</span><b>15° · 25 mi</b></li>
+          <li><span>Hot Springs Mountain · 6,533 ft</span><b>47° · 31 mi</b></li>
+          <li><span>Volcan Mountain · 5,353 ft</span><b>61° · 25 mi</b></li>
+          <li><span>Cuyamaca Peak · 6,512 ft</span><b>102° · 22 mi</b></li>
+          <li><span>Iron Mountain · 2,696 ft</span><b>178° · 2.1 mi</b></li>
+          <li><span>Cowles Mountain · 1,591 ft</span><b>194° · 14 mi</b></li>
+          <li><span>Mount Soledad / coast · 823 ft</span><b>233° · 20 mi</b></li>
+          <li><span>Black Mountain · 1,552 ft</span><b>261° · 8.7 mi</b></li>
+          <li><span>Lake Poway trailhead · ~953 ft</span><b>265° · 2.3 mi</b></li>
         </ul>
       </div>
     </div>
