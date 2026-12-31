@@ -9,6 +9,15 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: '101: How My Site Works',
+    description:
+      'A technical tour of this site and the AI agent who helps run it: GitHub Pages and Vite, a Linux VM with zero listening ports, ephemeral ports and htons(443), SSH deploys on port 443 with an ECDSA P-384 key after the Dec 2026 NSA/NIST guidance deprecated Ed25519, and how the model is queried from the VM while tools execute locally.',
+    tags: ['Technical', 'Networking', 'Linux', 'AI Agents'],
+    url: 'https://www.nepaliboy.com/how-my-site-works-101/',
+    icon: '🔌',
+    image: '/how-my-site-works-101/diagram.png',
+  },
+  {
     title: 'Real-Time Celebrations Map',
     description:
       'Watch the New Year sweep across the planet in real time — 33 cities from Kiritimati to Pago Pago on a live world map, with ticking clocks, local greetings, and fireworks the moment each city crosses midnight.',
@@ -103,6 +112,15 @@ export interface Story {
 }
 
 export const latestStories: Story[] = [
+  {
+    title: "101: How My Site Works",
+    date: "Dec 31, 2026",
+    category: "others",
+    description: "Ports, packets, a Linux VM with no listening sockets, SSH on 443 with a P-384 key, and an AI agent loop — the engineering behind nepaliboy.com, with diagrams and sample code.",
+    url: "https://www.nepaliboy.com/how-my-site-works-101/",
+    image: "/how-my-site-works-101/diagram.png",
+    badge: "🔌 Technical",
+  },
   {
     title: "Real-Time Celebrations Map",
     date: "Dec 31, 2026",
