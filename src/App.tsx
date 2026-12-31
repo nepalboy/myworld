@@ -3,6 +3,7 @@ import './App.css';
 import About from './components/About';
 import GallerySection from './components/GallerySection';
 import AdUnit from './components/AdUnit';
+import SiteSearch from './components/SiteSearch';
 import { latestStories } from './data/projects';
 
 function App() {
@@ -17,6 +18,7 @@ function App() {
               <Link to="/" className="nav-link mobile-hide">Home</Link>
               <Link to="/about" className="nav-link">About</Link>
             </div>
+            <SiteSearch />
             <img src="/avatar.jpg" alt="Profile" className="nav-avatar" />
           </div>
         </nav>
