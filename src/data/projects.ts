@@ -9,6 +9,15 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: 'Real-Time Celebrations Map',
+    description:
+      'Watch the New Year sweep across the planet in real time — 33 cities from Kiritimati to Pago Pago on a live world map, with ticking clocks, local greetings, and fireworks the moment each city crosses midnight.',
+    tags: ['Live', 'World Map', 'New Year'],
+    url: 'https://www.nepaliboy.com/celebrations-map/',
+    icon: '🎆',
+    image: '/home-preview-v3.png',
+  },
+  {
     title: 'Traversing With Time',
     description:
       'Personal travel stories and trekking guides from Nepal, Tanzania, and beyond. Read about my Everest Base Camp trek in the Himalayas, climbing Mount Kilimanjaro, high-altitude hiking tips, and cultural experiences from concerts to mountain villages across continents.',
@@ -94,6 +103,15 @@ export interface Story {
 }
 
 export const latestStories: Story[] = [
+  {
+    title: "Real-Time Celebrations Map",
+    date: "Dec 31, 2026",
+    category: "others",
+    description: "Watch the New Year sweep across the planet in real time — 33 cities from Kiritimati to Pago Pago on a live world map, with ticking clocks, local greetings, and fireworks the moment each city crosses midnight.",
+    url: "https://www.nepaliboy.com/celebrations-map/",
+    image: "/home-preview-v3.png",
+    badge: "🎆 Live",
+  },
   {
     title: "The Hope",
     date: "Dec 22, 2026",
