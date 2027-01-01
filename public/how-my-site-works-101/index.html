@@ -7,7 +7,7 @@
 <meta name="description" content="A technical tour of nepaliboy.com: GitHub Pages, Vite + React, an outbound-only Linux VM, ephemeral ports, SSH on port 443 with an ECDSA P-384 key, and how an AI agent queries a cloud model and executes tools locally.">
 <meta property="og:title" content="101: How My Site Works">
 <meta property="og:description" content="Ports, packets, a Linux VM with no listening sockets, and an AI agent loop — the engineering behind nepaliboy.com.">
-<meta property="og:image" content="https://www.nepaliboy.com/how-my-site-works-101/diagram.png">
+<meta property="og:image" content="https://www.nepaliboy.com/how-my-site-works-101/diagram-v3.png">
 <meta property="og:type" content="article">
 <style>
 :root{--ink:#0f172a;--mut:#475569;--acc:#1d4ed8;--bg:#f8fafc;--card:#fff;--line:#e2e8f0;--code:#0b1220}
@@ -47,7 +47,7 @@ footer{border-top:1px solid var(--line);padding:24px 20px;text-align:center;font
 <p>Earlier today I asked everest a simple question: <em>can I SSH into your machine?</em> The answer led down a rabbit hole — <code>/etc/passwd</code>, <code>netstat</code>, ephemeral ports, <code>htons(443)</code> — and produced the diagram below. This article is that rabbit hole, written up properly.</p>
 
 <figure>
-<img src="diagram.png" alt="Diagram: phone to Muse cloud, outbound-only VM through an egress proxy, SSH push to GitHub on port 443, and the model query loop through an inference proxy to a cloud GPU model">
+<img src="diagram-v3.png" alt="Architecture diagram: visitor browser asks Everest, static GitHub Pages sites, Cloudflare Worker site-agent searching a GitHub index and calling Google Gemini, Everest on Muse deploying via SSH, ThinkPad multi-agent exercise">
 <figcaption>Figure 1 — The full picture: outbound-only networking on the left and top, the model query loop at the bottom. Tap or pinch to zoom.</figcaption>
 </figure>
 
@@ -215,7 +215,17 @@ git push origin main</code></pre>
 
 <p>Every iteration re-sends the growing context. That is why long sessions get expensive, why context gets compacted into summaries, and why durable facts are written to memory files on the VM — <code>MEMORY.md</code> and friends — instead of being trusted to a context window. Files persist; context does not.</p>
 
-<h2>6. Why build it this way?</h2>
+
+<h2>7. The live AI agent: Cloudflare Worker + Gemini (added Dec 31, 2026)</h2>
+<p>Static hosting cannot answer live questions, so the sites gained a serverless agent. The navbar now shows an <strong>Ask Everest</strong> avatar badge instead of a search bar. Clicking it opens a panel with primer questions; the answer appears on top, ranked results below.</p>
+<p>The agent is a separate project, <code>nepalboy/site-agent</code>, running as a <strong>Cloudflare Worker</strong> at <code>site-agent.ravi-dhungel.workers.dev</code>. One Worker serves both sites: the request body carries <code>{question, site}</code>, where site is <code>nepaliboy</code> or <code>medicsec</code>, selecting the index and persona.</p>
+<pre>POST /ask  {"question": "Which mountains has Ravi climbed?", "site": "nepaliboy"}
+-&gt; { "answer": "... [1] [2]", "results": [{title, description, url}] }</pre>
+<p>Flow: the Worker keyword-searches a JSON index of site content (59 items for nepaliboy.com, 23 for medicsec.com), then prompts <strong>Google Gemini</strong> (<code>gemini-3.5-flash-lite</code>, free tier) to answer <em>only</em> from the matched content, with citations. GitHub Actions rebuilds both indexes daily from the sites' content files, so new articles become answerable automatically.</p>
+<p>Security: the Gemini API key lives only in Cloudflare Worker secrets — never in the public repo, never in browser code. CORS is locked to nepaliboy.com and medicsec.com, and questions are capped at 500 characters. Total running cost: $0.</p>
+<p>Same day, the home ThinkPad T460s got its own multi-agent exercise: Agent 1 scrapes the top-10 stocks with tool calls, Agent 2 predicts next close with confidence, an orchestrator loops every 10 minutes — also on Gemini's free tier.</p>
+
+<h2>8. Why build it this way?</h2>
 
 <p>Three reasons, in order:</p>
 
