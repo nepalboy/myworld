@@ -324,7 +324,19 @@ export default function SiteSearch() {
         <div className="site-search-panel">
           {(
             <div className="site-search-ai">
-              <div className="site-search-ai-title">🏔️ Ask Everest AI</div>
+              <div className="site-search-ai-header">
+                <img
+                  className="site-search-ai-avatar"
+                  src="/everest-avatar.jpg"
+                  alt="Everest, Ravi's Muse AI agent"
+                />
+                <div>
+                  <div className="site-search-ai-title">Ask Everest</div>
+                  <div className="site-search-ai-subtitle">
+                    Ravi's Muse AI agent · answers from this site's content
+                  </div>
+                </div>
+              </div>
               <div className="site-search-chips">
                 {AI_PRIMERS.map((primer) => (
                   <button

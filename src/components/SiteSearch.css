@@ -184,3 +184,9 @@
 .site-search-ai-title { font-weight: 700; margin-bottom: 8px; }
 .site-search-ai .site-search-chips { margin-bottom: 10px; }
 .site-search-ai-button { background: linear-gradient(135deg, #2563eb, #7c3aed); font-size: 15px; padding: 10px 12px; }
+
+.site-search-ai-header { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.site-search-ai-avatar { width: 44px; height: 44px; border-radius: 50%; object-fit: cover;
+  border: 2px solid rgba(124,58,237,.6); }
+.site-search-ai-title { margin-bottom: 0; font-size: 16px; }
+.site-search-ai-subtitle { font-size: 12px; opacity: .75; }
