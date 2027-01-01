@@ -261,3 +261,5 @@
     max-height: calc(100dvh - 80px) !important;
   }
 }
+.site-search-panel a .site-search-result-title,
+.site-search-result-title { color: #1d4ed8 !important; text-decoration: underline; text-underline-offset: 2px; }
