@@ -280,6 +280,16 @@ export default function SiteSearch() {
 
   return (
     <div className="site-search" ref={rootRef}>
+      <button
+        type="button"
+        className="site-search-agent-badge"
+        onClick={() => { setIsOpen(true); inputRef.current?.focus(); }}
+        aria-label="Ask Everest, Ravi's Muse AI agent"
+        title="Ask Everest — Ravi's Muse AI agent"
+      >
+        <img src="/everest-avatar.jpg" alt="" />
+        <span>Ask Everest</span>
+      </button>
       <span className="site-search-icon" aria-hidden="true">
         🔍
       </span>
