@@ -12,6 +12,14 @@ interface SearchItem {
   icon?: string;
 }
 
+const AI_PRIMERS = [
+  'Which mountains has Ravi climbed?',
+  'What is MedicSec about?',
+  'Tell me about his book The Hope',
+  'San Diego soccer stories',
+  'His immigration journey',
+];
+
 const POPULAR_SEARCHES = [
   'Everest',
   'Kilimanjaro',
@@ -240,8 +248,9 @@ export default function SiteSearch() {
     inputRef.current?.focus();
   }
 
-  async function askAi() {
-    const question = query.trim();
+  async function askAi(primer?: string) {
+    const question = (primer ?? query).trim();
+    if (primer) setQuery(primer);
     if (!question || aiLoading) return;
     setAiLoading(true);
     setAiAnswer('');
@@ -279,7 +288,7 @@ export default function SiteSearch() {
         className="site-search-input"
         type="search"
         value={query}
-        placeholder="Search Everest, hikes, MedicSec…"
+        placeholder="Ask or search: Everest, hikes, MedicSec…"
         aria-label="Search Nepaliboy.com"
         role="combobox"
         aria-expanded={showPanel}
@@ -313,15 +322,29 @@ export default function SiteSearch() {
 
       {showPanel && (
         <div className="site-search-panel">
-          {hasQuery && (
+          {(
             <div className="site-search-ai">
+              <div className="site-search-ai-title">🏔️ Ask Everest AI</div>
+              <div className="site-search-chips">
+                {AI_PRIMERS.map((primer) => (
+                  <button
+                    key={primer}
+                    type="button"
+                    className="site-search-chip"
+                    onClick={() => askAi(primer)}
+                    disabled={aiLoading}
+                  >
+                    {primer}
+                  </button>
+                ))}
+              </div>
               <button
                 type="button"
                 className="site-search-ai-button"
-                onClick={askAi}
-                disabled={aiLoading}
+                onClick={() => askAi()}
+                disabled={aiLoading || !hasQuery}
               >
-                {aiLoading ? '🏔️ Asking Everest…' : '🏔️ Ask AI about this'}
+                {aiLoading ? 'Asking Everest…' : hasQuery ? `Ask AI: “${query.trim()}”` : 'Type a question, then Ask AI'}
               </button>
               {aiAnswer && <p className="site-search-ai-answer">{aiAnswer}</p>}
               {aiResults.length > 0 && (
