@@ -9,8 +9,8 @@ import { latestStories } from './data/projects';
 
 
 const CITIES = [
-  { name: 'San Diego', tz: 'America/Los_Angeles', lat: 32.7157, lon: -117.1611, unit: 'fahrenheit', symbol: '°F' },
-  { name: 'Bhaktapur', tz: 'Asia/Kathmandu', lat: 27.6710, lon: 85.4298, unit: 'celsius', symbol: '°C' },
+  { name: 'San Diego', tz: 'America/Los_Angeles', lat: 32.7157, lon: -117.1611 },
+  { name: 'Bhaktapur', tz: 'Asia/Kathmandu', lat: 27.6710, lon: 85.4298 },
 ] as const;
 
 function weatherLabel(code: number): string {
@@ -38,10 +38,12 @@ function CityClocks() {
       const out: Record<string, string> = {};
       await Promise.all(CITIES.map(async (c) => {
         try {
-          const r = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${c.lat}&longitude=${c.lon}&current=temperature_2m,weather_code&temperature_unit=${c.unit}`);
+          const r = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${c.lat}&longitude=${c.lon}&current=temperature_2m,weather_code&temperature_unit=celsius`);
           if (!r.ok) throw new Error('weather');
           const d = await r.json();
-          out[c.name] = `${weatherLabel(d.current.weather_code)} ${Math.round(d.current.temperature_2m)}${c.symbol}`;
+          const tempC = d.current.temperature_2m;
+          const tempF = tempC * 9 / 5 + 32;
+          out[c.name] = `${weatherLabel(d.current.weather_code)} ${Math.round(tempF)}°F / ${Math.round(tempC * 10) / 10}°C`;
         } catch { out[c.name] = '—'; }
       }));
       if (!cancelled) setWeather(out);

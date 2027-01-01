@@ -564,23 +564,25 @@ body, .app { background: var(--page-bg); color: var(--text); }
   .about-section, .gallery-section { padding-top: 8rem; }
 }
 
-/* Jan 1, 2027: modest crimson welcome line + two-line San Diego/Bhaktapur top bar */
+/* Jan 1, 2027: modest crimson welcome line + roomier two-line San Diego/Bhaktapur top bar, both °F/°C, smaller foothills tagline */
 .hero-title { font-size: clamp(1rem, 2vw, 1.15rem); line-height: 1.25; color: #FF8FA3; -webkit-text-fill-color: #FF8FA3; background: none; }
-.topbar { position: fixed; top: 0; left: 0; right: 0; z-index: 1001; display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; padding: 0.3rem 1rem; background: var(--brand); color: #ffffff; border-bottom: 2px solid var(--brand-accent); font-size: 0.8rem; line-height: 1.3; }
-.topbar-city { display: flex; flex-direction: column; min-width: 0; max-width: 49%; }
+.hero-sub { font-size: clamp(0.85rem, 1.6vw, 0.95rem); }
+.topbar { position: fixed; top: 0; left: 0; right: 0; z-index: 1001; display: flex; justify-content: space-between; align-items: flex-start; gap: 2rem; padding: 0.55rem 1.25rem; background: var(--brand); color: #ffffff; border-bottom: 2px solid var(--brand-accent); font-size: 0.8rem; line-height: 1.45; }
+.topbar-city { display: flex; flex-direction: column; gap: 0.15rem; min-width: 0; max-width: 49%; }
 .topbar-right { align-items: flex-end; text-align: right; }
 .topbar-line { display: block; max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .topbar-city strong { color: #FF8FA3; letter-spacing: 0.02em; }
 .topbar-time { font-weight: 800; font-variant-numeric: tabular-nums; }
 .topbar-date { color: #e2e8f0; }
 .topbar-weather { color: #ffffff; }
-.navbar { top: 45px; }
-.hero { margin-top: 103px; }
-.about-section, .gallery-section { padding-top: 8.5rem; }
+.navbar { top: 60px; }
+.hero { margin-top: 118px; }
+.about-section, .gallery-section { padding-top: 9.4rem; }
 @media (max-width: 768px) {
-  .topbar { padding: 0.25rem 0.55rem; font-size: 0.64rem; gap: 0.4rem; }
+  .topbar { padding: 0.45rem 0.7rem; font-size: 0.68rem; gap: 0.75rem; }
   .topbar-city { max-width: 49%; }
-  .navbar { top: 37px; }
-  .hero { margin-top: 178px; }
-  .about-section, .gallery-section { padding-top: 10rem; }
+  .hero-sub { font-size: 0.8rem; }
+  .navbar { top: 51px; }
+  .hero { margin-top: 192px; }
+  .about-section, .gallery-section { padding-top: 10.9rem; }
 }
