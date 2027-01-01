@@ -190,3 +190,17 @@
   border: 2px solid rgba(124,58,237,.6); }
 .site-search-ai-title { margin-bottom: 0; font-size: 16px; }
 .site-search-ai-subtitle { font-size: 12px; opacity: .75; }
+
+/* Contrast fix: explicit dark text on light panel */
+.site-search-panel { background: #ffffff; color: #111827; }
+.site-search-ai { color: #111827; }
+.site-search-ai-title { color: #111827; }
+.site-search-ai-subtitle { color: #374151; opacity: 1; }
+.site-search-ai-answer { color: #111827; font-size: 15px; }
+.site-search-chip { color: #1f2937; background: #ffffff; border: 1px solid #9ca3af;
+  font-weight: 500; }
+.site-search-chip:hover { background: #eef2ff; border-color: #6366f1; }
+.site-search-result-title { color: #111827; font-weight: 600; }
+.site-search-result-description { color: #374151; }
+.site-search-result-meta { color: #6b7280; }
+.site-search-empty p { color: #374151; }
