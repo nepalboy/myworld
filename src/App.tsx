@@ -54,10 +54,12 @@ function CityClocks() {
     <div className="topbar" aria-label="San Diego and Bhaktapur local time and weather">
       {CITIES.map((c) => (
         <div key={c.name} className={`topbar-city topbar-${c.name === 'San Diego' ? 'left' : 'right'}`}>
-          <strong>{c.name}</strong>
-          <span className="topbar-time">{new Intl.DateTimeFormat('en-US', { timeZone: c.tz, hour: 'numeric', minute: '2-digit', second: '2-digit', hour12: true }).format(now)}</span>
-          <span className="topbar-date">{new Intl.DateTimeFormat('en-US', { timeZone: c.tz, weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' }).format(now)}</span>
-          <span className="topbar-weather">{weather[c.name] ?? '…'}</span>
+          <span className="topbar-line">
+            <strong>{c.name}</strong>
+            <span className="topbar-time"> · {new Intl.DateTimeFormat('en-US', { timeZone: c.tz, hour: 'numeric', minute: '2-digit', second: '2-digit', hour12: true }).format(now)}</span>
+            <span className="topbar-date"> · {new Intl.DateTimeFormat('en-US', { timeZone: c.tz, weekday: 'short', month: 'short', day: 'numeric' }).format(now)}</span>
+          </span>
+          <span className="topbar-line topbar-weather">{weather[c.name] ?? '…'}</span>
         </div>
       ))}
     </div>
