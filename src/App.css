@@ -485,55 +485,64 @@
   }
 }
 
-/* ===== Two-theme colors (Dec 22, 2026): Travel green, Others blue, readability first ===== */
+/* ===== Nepaliboy brand theme (Jan 1, 2027): slate #334155, crimson #DC143C, Himalayan blue #003893 ===== */
 :root {
-  --travel-dark: #14532d;
-  --travel-mid: #15803d;
-  --travel-card: #f0fdf4;
-  --others-dark: #1e3a8a;
-  --others-mid: #2563eb;
-  --others-card: #eff6ff;
-  --page-bg: #f7f7f5;
-  --ink: #1a1a1a;
+  --travel-dark: var(--brand);
+  --travel-mid: var(--brand-blue);
+  --travel-card: var(--card);
+  --others-dark: var(--brand);
+  --others-mid: var(--brand-accent);
+  --others-card: var(--card);
+  --page-bg: var(--bg);
+  --ink: var(--text);
 }
-body, .app { background: var(--page-bg); }
-.navbar { background: linear-gradient(135deg, #14532d 0%, #166534 100%); border-bottom: 3px solid #d4af37; }
-.nav-logo { background: linear-gradient(135deg, #fbbf24, #d4af37); -webkit-background-clip: text; background-clip: text; text-shadow: none; }
-.nav-link { color: #fef3c7; }
+body, .app { background: var(--page-bg); color: var(--text); }
+.navbar { background: linear-gradient(135deg, var(--brand) 0%, var(--brand-blue) 100%); border-bottom: 3px solid var(--brand-accent); }
+.nav-logo { background: none; -webkit-text-fill-color: #ffffff; color: #ffffff; text-shadow: none; }
+.nav-link { color: #e2e8f0; }
 .nav-link:hover { color: #fff; background: rgba(255,255,255,.18); }
-.hero { background: linear-gradient(135deg, #14532d 0%, #166534 60%, #1e40af 130%); }
-.hero::before { background: radial-gradient(circle at 20% 50%, rgba(251,191,36,.20) 0%, transparent 50%), radial-gradient(circle at 80% 50%, rgba(59,130,246,.25) 0%, transparent 50%); }
-.hero-title { background: linear-gradient(to right, #fff 40%, #fde68a); -webkit-background-clip: text; background-clip: text; }
-.hero-sub { color: #fde68a; }
+.hero { background: linear-gradient(135deg, var(--brand) 0%, var(--brand-blue) 85%, var(--brand-accent) 160%); }
+.hero::before { background: radial-gradient(circle at 20% 50%, rgba(220,20,60,.22) 0%, transparent 50%), radial-gradient(circle at 80% 50%, rgba(255,255,255,.16) 0%, transparent 50%); }
+.hero-title { background: none; -webkit-text-fill-color: #ffffff; color: #ffffff; }
+.hero-sub { color: #e2e8f0; }
 .stories-section, .projects-section { background: var(--page-bg); }
-.section-title { background: linear-gradient(to right, var(--travel-dark), var(--others-dark)); -webkit-background-clip: text; background-clip: text; }
-.section-subtitle { color: #374151; }
-.footer { background: linear-gradient(to top, #14532d, #166534); border-top: 3px solid #d4af37; }
-.footer-content p, .footer-link, .footer-meta { color: #fef3c7; }
-.footer-link:hover { color: #fbbf24; }
+.section-title { background: none; -webkit-text-fill-color: var(--brand); color: var(--brand); }
+.section-subtitle { color: var(--muted); }
+.footer { background: linear-gradient(to top, var(--brand), var(--brand-blue)); border-top: 3px solid var(--brand-accent); }
+.footer-content p, .footer-link, .footer-meta { color: #e2e8f0; }
+.footer-link:hover { color: #ffffff; text-decoration: underline; }
 
 /* Travel (3 columns) + Others (last column) layout */
 .stories-layout { display: grid; grid-template-columns: 3fr 1fr; gap: var(--spacing-md); max-width: 1400px; margin: 0 auto; align-items: start; }
 .stories-grid-travel { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--spacing-md); }
 .stories-grid-others { display: grid; grid-template-columns: 1fr; gap: var(--spacing-md); }
-.stories-column-title { font-size: 1.35rem; font-weight: 800; color: var(--travel-dark); border-bottom: 3px solid var(--travel-mid); padding-bottom: .35rem; margin: 0 0 var(--spacing-md) 0; }
-.stories-column-title-others { color: var(--others-dark); border-bottom-color: var(--others-mid); }
-.story-card { background: var(--travel-card); border: 2px solid var(--travel-mid); box-shadow: 0 2px 10px rgba(20,83,45,.15); }
-.story-card:hover { box-shadow: 0 8px 24px rgba(21,128,61,.30); border-color: var(--travel-dark); }
-.story-card-others { background: var(--others-card); border-color: var(--others-mid); }
-.story-card-others:hover { border-color: var(--others-dark); box-shadow: 0 8px 24px rgba(37,99,235,.30); }
-.story-title { color: var(--travel-dark); }
-.story-card-others .story-title { color: var(--others-dark); }
-.story-date { color: #166534; font-weight: 700; }
-.story-card-others .story-date { color: #1d4ed8; }
-.story-description { color: var(--ink); }
-.story-link { color: #15803d; font-weight: 700; }
-.story-card-others .story-link { color: #1d4ed8; }
+.stories-column-title { font-size: 1.35rem; font-weight: 800; color: var(--brand); border-bottom: 3px solid var(--brand-accent); padding-bottom: .35rem; margin: 0 0 var(--spacing-md) 0; }
+.stories-column-title-others { color: var(--brand); border-bottom-color: var(--brand-blue); }
+.story-card { position: relative; background: var(--card); border: 1px solid var(--border); border-top: 4px solid var(--brand-blue); box-shadow: var(--shadow-md); overflow: hidden; }
+.story-card:hover { box-shadow: var(--shadow-glow); border-color: var(--brand); border-top-color: var(--brand-accent); }
+.story-card-others { background: var(--card); border-top-color: var(--brand-accent); }
+.story-card-others:hover { border-color: var(--brand); border-top-color: var(--brand-blue); }
+.story-title { color: var(--brand); }
+.story-card-others .story-title { color: var(--brand); }
+.story-date { color: var(--brand-accent); font-weight: 700; }
+.story-card-others .story-date { color: var(--brand-blue); }
+.story-description { color: var(--text); }
+.story-link { color: var(--brand-blue); font-weight: 700; text-decoration: underline; }
+.story-card-others .story-link { color: var(--brand-accent); }
+
+/* Hike difficulty badge (corner) + info strip */
+.story-image-wrap { position: relative; display: block; }
+.hike-badge { position: absolute; top: 0.6rem; right: 0.6rem; z-index: 2; color: #ffffff; font-weight: 800; font-size: 0.72rem; letter-spacing: 0.06em; padding: 0.28rem 0.65rem; border-radius: 999px; box-shadow: 0 2px 8px rgba(0,0,0,.35); }
+.hike-badge-low { background: #15803D; }
+.hike-badge-medium { background: #D97706; }
+.hike-badge-high { background: #DC143C; }
+.hike-strip { display: flex; flex-wrap: wrap; gap: 0.35rem 0.8rem; background: var(--bg); border: 1px solid var(--border); border-left: 4px solid var(--brand-accent); border-radius: var(--radius-sm); padding: 0.5rem 0.65rem; margin: 0 0 var(--spacing-sm) 0; font-size: 0.82rem; font-weight: 600; color: var(--brand); line-height: 1.45; }
+.hike-strip span { overflow-wrap: anywhere; }
 
 /* Project/collection cards */
-.projects-grid > * { background: #ffffff !important; border: 2px solid var(--travel-mid) !important; color: var(--ink); }
-.projects-grid h3, .projects-grid h4 { color: var(--travel-dark) !important; }
-.projects-grid p { color: var(--ink) !important; }
+.projects-grid > * { background: var(--card) !important; border: 1px solid var(--border) !important; border-top: 4px solid var(--brand-blue) !important; color: var(--text); }
+.projects-grid h3, .projects-grid h4 { color: var(--brand) !important; }
+.projects-grid p { color: var(--text) !important; }
 
 @media (max-width: 1100px) {
   .stories-layout { grid-template-columns: 2fr 1fr; }
@@ -542,15 +551,15 @@ body, .app { background: var(--page-bg); }
 @media (max-width: 768px) {
   .stories-layout { grid-template-columns: 1fr; }
   .stories-grid-travel { grid-template-columns: 1fr; }
+  .hike-strip { font-size: 0.8rem; }
 }
 
-.story-badge { display: inline-block; background: #1d4ed8; color: #ffffff; font-weight: 700; font-size: 0.8rem; padding: 0.2rem 0.6rem; border-radius: 999px; margin: 0 0 0.4rem 0; letter-spacing: 0.02em; }
+.story-badge { display: inline-block; background: var(--brand-blue); color: #ffffff; font-weight: 700; font-size: 0.8rem; padding: 0.2rem 0.6rem; border-radius: 999px; margin: 0 0 0.4rem 0; letter-spacing: 0.02em; }
 
 /* Navbar search assistant layout */
 .nav-content { gap: var(--spacing-sm); }
 @media (max-width: 768px) {
   .nav-content { flex-wrap: wrap; }
-  /* Navbar is two rows tall on mobile (search row), so push page tops down */
   .hero { margin-top: 118px; }
   .about-section, .gallery-section { padding-top: 8rem; }
 }

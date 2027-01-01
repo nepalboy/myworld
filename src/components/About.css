@@ -135,3 +135,8 @@
         font-size: 2rem;
     }
 }
+/* Brand theme Jan 1, 2027 */
+.about-section { background: var(--bg); color: var(--text); }
+.about-section h1, .about-section h2, .about-section h3 { background: none; -webkit-text-fill-color: var(--brand); color: var(--brand); }
+.about-section p, .about-section li { color: var(--text); }
+.about-section a { color: var(--brand-blue); text-decoration: underline; }

@@ -40,8 +40,8 @@ function App() {
         {/* Footer */}
         <footer className="footer">
           <div className="footer-content">
-            <p>&copy; 2026 Nepaliboy.com — Ravi Dhungel. Stories on Nepal travel, Himalayan trekking, medical device cybersecurity, photography, immigration, and San Diego life.</p>
-            <p className="footer-meta">Last updated: December 26, 2026 | San Diego</p>
+            <p>&copy; 2027 Nepaliboy.com — Ravi Dhungel. Stories on Nepal travel, Himalayan trekking, medical device cybersecurity, photography, immigration, and San Diego life.</p>
+            <p className="footer-meta">Last updated: January 1, 2027 | San Diego</p>
             <div className="footer-links">
               <a href="https://nepalboy.github.io/Travelnew/#/" target="_blank" rel="noopener noreferrer" className="footer-link">
                 Travel Blog
@@ -82,10 +82,25 @@ function HomePage() {
             <div className="stories-grid-travel">
               {latestStories.filter((s) => s.category === 'travel').map((story) => (
                 <a key={story.title} href={story.url} target="_blank" rel="noopener noreferrer" className="story-card">
-                  <img src={story.image} alt={story.title} className="story-image" loading="lazy" />
+                  <span className="story-image-wrap">
+                    <img src={story.image} alt={story.title} className="story-image" loading="lazy" />
+                    {story.hikeInfo && (
+                      <span className={`hike-badge hike-badge-${story.hikeInfo.difficulty.toLowerCase()}`}>
+                        {story.hikeInfo.difficulty.toUpperCase()}
+                      </span>
+                    )}
+                  </span>
                   {story.badge && <span className="story-badge">{story.badge}</span>}
                   <h3 className="story-title">{story.title}</h3>
                   <p className="story-date">{story.date}</p>
+                  {story.hikeInfo && (
+                    <p className="hike-strip">
+                      <span>⏱ {story.hikeInfo.expectedTime}</span>
+                      <span>🅿 {story.hikeInfo.parking}</span>
+                      {story.hikeInfo.distance && <span>🥾 {story.hikeInfo.distance}</span>}
+                      {story.hikeInfo.elevationGain && <span>⛰ {story.hikeInfo.elevationGain}</span>}
+                    </p>
+                  )}
                   <p className="story-description">{story.description}</p>
                   <span className="story-link">Read the story →</span>
                 </a>

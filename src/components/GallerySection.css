@@ -110,3 +110,7 @@
         background: linear-gradient(to top, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.4));
     }
 }
+/* Brand theme Jan 1, 2027 */
+.gallery-section { background: var(--bg); color: var(--text); }
+.gallery-section h1, .gallery-section h2, .gallery-section h3 { color: var(--brand); }
+.gallery-section p { color: var(--text); }

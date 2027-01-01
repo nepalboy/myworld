@@ -101,6 +101,14 @@ export const projects: Project[] = [
   },
 ];
 
+export interface HikeInfo {
+  difficulty: 'Low' | 'Medium' | 'High';
+  expectedTime: string;
+  parking: string;
+  distance?: string;
+  elevationGain?: string;
+}
+
 export interface Story {
   title: string;
   date: string;
@@ -109,6 +117,7 @@ export interface Story {
   url: string;
   image: string;
   badge?: string;
+  hikeInfo?: HikeInfo;
 }
 
 export const latestStories: Story[] = [
@@ -194,22 +203,25 @@ export const latestStories: Story[] = [
     description: "Potato Chip Rock is the popular name. The mountain itself is literally Mount Woodson. A very wet trail after the rain, three eagles overhead, a busy friendly trail, and a summit 360 arrow-mapped peak by peak — ocean west, Iron Mountain due south. The rock that looked broken from below was intact at the top. 8 miles, 2,000 feet of gain, 3 hours 32 minutes, ending with fishing people and black dogs swimming in Lake Poway.",
     url: "https://www.nepaliboy.com/mount-woodson/",
     image: "/images/mount-woodson-summit.jpg",
+    hikeInfo: { difficulty: "Medium", expectedTime: "~3h 30m", parking: "Lake Poway lot · ~$10 non-residents weekends/holidays, free weekdays", distance: "8 mi", elevationGain: "2,000 ft gain" }
   },
   {
     title: "Hot Springs Mountain — Dec 20, 2026 Hike",
     date: "Dec 20, 2026",
     category: "travel",
-    description: "It was a beautiful Sunday morning. We drove all the way from San Diego to the trailhead of Hot Springs Mountain — the highest peak in San Diego County at 6,533 feet. Windy, flat, and beautiful on top, with a summit compass from the snow peaks in the north to the Salton Sea in the east. 3 hours 58 minutes, trailhead to trailhead. Hike type: Medium.",
+    description: "It was a beautiful Sunday morning. We drove all the way from San Diego to the trailhead of Hot Springs Mountain — the highest peak in San Diego County at 6,533 feet. Windy, flat, and beautiful on top, with a summit compass from the snow peaks in the north to the Salton Sea in the east. 3 hours 58 minutes, trailhead to trailhead. Hike type: High.",
     url: "https://www.nepaliboy.com/hot-springs-mountain/",
     image: "/images/hot-springs-mountain-summit.jpg",
+    hikeInfo: { difficulty: "High", expectedTime: "~4–5h", parking: "Los Coyotes Reservation permit · ~$10/person", distance: "~10 mi", elevationGain: "6,533 ft summit" }
   },
   {
     title: "Black Mountain — Dec 15, 2026 Hike",
     date: "Dec 15, 2026",
     category: "travel",
-    description: "From the PQ water tank service road up the Manzanita Loop Trail to the 1,554-foot Black Mountain summit — impossibly green, still-wet trails, a muddy stretch, and a labelled 360° panorama from San Clemente Island to Mt Woodson. 4.13 miles in 2 hours 44 minutes. Hike type: Easy.",
+    description: "From the PQ water tank service road up the Manzanita Loop Trail to the 1,554-foot Black Mountain summit — impossibly green, still-wet trails, a muddy stretch, and a labelled 360° panorama from San Clemente Island to Mt Woodson. 4.13 miles in 2 hours 44 minutes. Hike type: Low.",
     url: "https://www.nepaliboy.com/black-mountain/",
     image: "/images/black-mountain-summit-sign.jpg",
+    hikeInfo: { difficulty: "Low", expectedTime: "~2h 45m", parking: "Street parking at trailhead", distance: "4.13 mi", elevationGain: "1,554 ft summit" }
   },
   {
     title: "Navigating Eastern Caribbean on Icon of the Seas",
@@ -226,6 +238,7 @@ export const latestStories: Story[] = [
     description: "San Diego's most popular hike on a crystal-clear October morning: a full parking lot by 8 AM, the 1,591-foot summit — the highest point in the city — and 360-degree views from the ocean to the eastern mountains.",
     url: "https://nepalilad.blogspot.com/2026/10/hiking-cowles-mountain-in-dashain-oct.html",
     image: "https://nepalboy.github.io/Travelnew/images/cowles/cowles-01.jpg",
+    hikeInfo: { difficulty: "Medium", expectedTime: "~1h 30m–2h", parking: "Free lot/street parking, Golfcrest Dr", distance: "~3 mi", elevationGain: "~950 ft gain" }
   },
   {
     title: "Exploring South and North Fortuna: Jewels of Mission Trails",
@@ -234,6 +247,7 @@ export const latestStories: Story[] = [
     description: "Mission Trails Regional Park is San Diego's backyard wilderness, and the twin peaks of South and North Fortuna are its best half-day hike. Trailhead directions, elevation profiles, and photos from a weekend traverse of both summits.",
     url: "https://nepalilad.blogspot.com/2026/09/exploring-south-and-north-fortuna.html",
     image: "https://nepalboy.github.io/Travelnew/images/fortuna/fortuna-cover.jpg",
+    hikeInfo: { difficulty: "Medium", expectedTime: "~2h 30m–3h", parking: "Free Mission Trails parking", distance: "~5 mi", elevationGain: "Twin peaks, half-day" }
   },
   {
     title: "The Most Beautiful Scenic Hike of San Diego: Torrey Pines",
@@ -242,6 +256,7 @@ export const latestStories: Story[] = [
     description: "Torrey Pines State Natural Reserve has some of the most dramatic coastal scenery in Southern California — sandstone cliffs, rare Torrey pine trees, and sweeping views of the Pacific. My photo walk through the reserve, with trail notes and the best overlooks.",
     url: "https://nepalilad.blogspot.com/2026/09/the-most-beautiful-scenic-hike-of-san.html",
     image: "https://nepalboy.github.io/Travelnew/images/torrey-pines/torrey-cover.jpg",
+    hikeInfo: { difficulty: "Low", expectedTime: "~1–2h", parking: "State Parks lot ~$15–25/vehicle; free street parking outside gate", distance: "Coastal trails", elevationGain: "Bluff overlooks" }
   },
   {
     title: "Knott's Berry Farm with Ryan and Ella.",
@@ -266,6 +281,7 @@ export const latestStories: Story[] = [
     description: "In contrast, the Andes of South America—where Aconcagua reigns supreme—offer a different kind of majesty. Spanning the entire length of the continent, the Andes are the longest continental mountain range in the world. They feel older, more expansive, and rugged in a way that…",
     url: "https://nepalilad.blogspot.com/2026/01/trip-to-aconcagua-22841-ft.html",
     image: "https://nepalboy.github.io/Travelnew/images/journal/journal_52db77b2148c14e855f2246b33eec686.jpeg",
+    hikeInfo: { difficulty: "High", expectedTime: "Multi-week expedition", parking: "Expedition permit required; no trailhead parking", distance: "Andes expedition", elevationGain: "22,841 ft summit" }
   },
   {
     title: "Shakira Shakes Snapdragon: An Unforgettable Night in San Diego!",
@@ -282,6 +298,7 @@ export const latestStories: Story[] = [
     description: "“Jambo Jambo Bwana Habari Gani Nzuri Sana Wageni MwakariBishwa Kilimanjaro” - Kilimanjaro song \"Oh, the sheer variety of Kilimanjaro's terrain! It's like stepping through different worlds on a single mountain. You begin in the warmth of an equatorial setting at the base,…",
     url: "https://nepalilad.blogspot.com/2025/05/hiking-kilimanjaro-roof-of-africa.html",
     image: "https://lh7-rt.googleusercontent.com/docsz/AD_4nXcOdgrNratZDgXqn6MfCsMopcCNVsJOISnfijo7MV1IMK6OFXACj32egHGEjj9xZbeKN0soMPUliFG9n47Q733WHO-55ARytS0rJ7HiHwyo50QkUXVrVanNl90Uxp81FyG8KK3LbA?key=RG9KWpZ8wPjWWIcXoGdZIEc4",
+    hikeInfo: { difficulty: "High", expectedTime: "Multi-day trek", parking: "Park fees via licensed operator; gate parking", distance: "Multi-day route", elevationGain: "19,341 ft summit" }
   },
   {
     title: "Hiking Mt. Whitney 2024",
@@ -290,6 +307,7 @@ export const latestStories: Story[] = [
     description: "Sep 11, 2024 Onion Valley Camp Ground (9600 ft) - Day 01 Today marks the beginning of our adventure...",
     url: "https://nepalilad.blogspot.com/2024/12/hiking-mt-whitney-2024.html",
     image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgv4IzpVjl0RlQ0Qp4xwquMoz7jLrokwOW02O1GILIVQsQWeutgGMwU4htUvyDo7f6dFaYcvTZ0JJlVEeeRA40aMSRgCDwwiV7OknUR5rLbb_nb2jTlTtsa_kWUdeo0Nwlqo25jBcoWyU_evy_5UyR2tDeR0S1dbhxb1yJCAr8vbXtoIUH-vkYdwQ/w640-h480/IMG_1312.HEIC",
+    hikeInfo: { difficulty: "High", expectedTime: "1–2 days", parking: "Whitney Portal parking; wilderness permit required", distance: "~22 mi round trip", elevationGain: "14,505 ft summit" }
   },
   {
     title: "To Everest Base Camp and Back",
@@ -298,6 +316,7 @@ export const latestStories: Story[] = [
     description: "The trek to Everest Base Camp (5,364m) is the hardest and most rewarding thing I've done on foot: Lukla's mountain airstrip, Namche Bazaar's teahouses, and sunrise over the Khumbu Icefall. My full day-by-day account, with packing lessons for high-altitude trekking in Nepal.",
     url: "https://nepalilad.blogspot.com/2023/12/hiking-to-everest-base-camp.html",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_b2260118228568a9.jpeg",
+    hikeInfo: { difficulty: "High", expectedTime: "~12–14 days trek", parking: "No parking — fly to Lukla, teahouse trek; permits required", distance: "~80 mi round trip", elevationGain: "5,364 m base camp" }
   },
   {
     title: "Trip to Catalina Island",
@@ -322,6 +341,7 @@ export const latestStories: Story[] = [
     description: "It was a beautiful day on April 11, 2021, I have decided to hike to Mt. Palomar, 6138 Ft in altitude. We decided to park the car in the 95/76 intersection (33.32953375294505, -117.16200644173152) and do the car pooling. It was about 1 hr 40m from the northern part of San…",
     url: "https://nepalilad.blogspot.com/2021/04/southern-california-hike-to-palomar.html",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_05985ac3468a3422.jpg",
+    hikeInfo: { difficulty: "Medium", expectedTime: "~3–4h", parking: "Palomar Mountain State Park day use ~$10/vehicle", distance: "Forest loop trails", elevationGain: "6,138 ft summit" }
   },
   {
     title: "A lifetime volunteering opportunity at Petco COVID vaccination site",
@@ -354,6 +374,7 @@ export const latestStories: Story[] = [
     description: "The trail looks truly natural and aesthetically pleasant. The indispensable sage to hike and feel the himalayas surmounts by the superiority of nature and the cultural depth of the region. Experiencing the diverse landscapes from lush valleys to high altitude passes is a…",
     url: "https://nepalilad.blogspot.com/2017/05/traveling-in-himalayas-experiencing.html",
     image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRU9Nf-vGysb3GPtagMYdmBRQnzwshOXwAGxYKQvN30BxbT9_ph6tXUwYC-TizEAwjVozgEZ4xOt5dXOs7c_1tniZa-R7FvO_59H9hp8dZ3ARfiiGtx9cdqI7cXwYSbgYUUJbI/s640/G0040132.JPG",
+    hikeInfo: { difficulty: "Low", expectedTime: "Multi-day village trek", parking: "Village trailheads; no parking fee", distance: "Himalayan foothills", elevationGain: "Cultural trek" }
   },
   {
     title: "Hiking Anza-Borrego Desert State Park",
@@ -362,6 +383,7 @@ export const latestStories: Story[] = [
     description: "It was early morning on March 18, 2017 when David, Mariya and myself decided to hike on Anza Borego Desert, 94 miles north east from San Diego. It has been quite foggy morning for last couple of weeks as the day temperature rises on San Diego . With the rise in temperature in…",
     url: "https://nepalilad.blogspot.com/2017/04/hiking-anza-borrego-desert-state-park.html",
     image: "https://nepalboy.github.io/Travelnew/images/blogspot/blogspot_c6dca6d15d2ebb4f.png",
+    hikeInfo: { difficulty: "Medium", expectedTime: "~2–4h (desert heat)", parking: "State Park day-use lots ~$10/vehicle", distance: "Desert trails", elevationGain: "Colorado Desert" }
   },
   {
     title: "2015 - Conundrum of Nature",
