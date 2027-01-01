@@ -10,6 +10,7 @@ interface SearchItem {
   date?: string;
   tags: string[];
   icon?: string;
+  difficulty?: string;
 }
 
 const AI_PRIMERS = [
@@ -27,6 +28,7 @@ const POPULAR_SEARCHES = [
   'MedicSec',
   'immigration',
   'San Diego soccer',
+  'Medium hikes',
 ];
 
 const MAX_RESULTS = 8;
@@ -53,6 +55,33 @@ function dedupeKey(url: string): string {
     .toLowerCase();
 }
 
+
+/** Searchable tags from hike difficulty/info, so "medium" finds medium hikes. */
+function hikeTags(hikeInfo?: {
+  difficulty: string;
+  expectedTime: string;
+  parking: string;
+  distance?: string;
+  elevationGain?: string;
+}): string[] {
+  if (!hikeInfo) return [];
+  const d = hikeInfo.difficulty.toLowerCase();
+  return [
+    d,
+    `${d} difficulty`,
+    `${d} hike`,
+    `${d} hikes`,
+    'hike',
+    'hikes',
+    'hiking',
+    'difficulty',
+    hikeInfo.expectedTime,
+    hikeInfo.parking,
+    hikeInfo.distance ?? '',
+    hikeInfo.elevationGain ?? '',
+  ].filter(Boolean);
+}
+
 function buildIndex(): SearchItem[] {
   const byKey = new Map<string, SearchItem>();
 
@@ -64,7 +93,8 @@ function buildIndex(): SearchItem[] {
       url: story.url,
       category: story.category === 'travel' ? 'Travel' : 'Others',
       date: story.date,
-      tags: [story.category],
+      tags: [story.category, ...hikeTags(story.hikeInfo)],
+      difficulty: story.hikeInfo?.difficulty,
     });
   }
 
@@ -73,7 +103,8 @@ function buildIndex(): SearchItem[] {
     const key = dedupeKey(project.url);
     const existing = byKey.get(key);
     if (existing) {
-      existing.tags = [...new Set([...existing.tags, ...project.tags])];
+      existing.tags = [...new Set([...existing.tags, ...project.tags, ...hikeTags((project as { hikeInfo?: Parameters<typeof hikeTags>[0] }).hikeInfo)])];
+      existing.difficulty = existing.difficulty ?? (project as { hikeInfo?: { difficulty: string } }).hikeInfo?.difficulty;
       existing.icon = project.icon;
     } else {
       byKey.set(key, {
@@ -81,8 +112,9 @@ function buildIndex(): SearchItem[] {
         description: project.description,
         url: project.url,
         category: 'Project',
-        tags: project.tags,
+        tags: [...project.tags, ...hikeTags((project as { hikeInfo?: Parameters<typeof hikeTags>[0] }).hikeInfo)],
         icon: project.icon,
+        difficulty: (project as { hikeInfo?: { difficulty: string } }).hikeInfo?.difficulty,
       });
     }
   }
@@ -413,6 +445,7 @@ export default function SiteSearch() {
                       </span>
                       <span className="site-search-result-meta">
                         {item.category}
+                        {item.difficulty ? ` · ${item.difficulty} difficulty` : ''}
                         {item.date ? ` · ${item.date}` : ''}
                       </span>
                       <span className="site-search-result-description">
