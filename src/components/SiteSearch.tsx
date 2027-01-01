@@ -298,7 +298,7 @@ export default function SiteSearch() {
         className="site-search-input"
         type="search"
         value={query}
-        placeholder="Ask or search: Everest, hikes, MedicSec…"
+        placeholder="Ask Everest…"
         aria-label="Search Nepaliboy.com"
         role="combobox"
         aria-expanded={showPanel}
