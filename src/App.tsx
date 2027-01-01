@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react';
 import { HashRouter as Router, Routes, Route, Link } from 'react-router-dom';
 import './App.css';
 import About from './components/About';
@@ -6,10 +7,68 @@ import AdUnit from './components/AdUnit';
 import SiteSearch from './components/SiteSearch';
 import { latestStories } from './data/projects';
 
+
+const CITIES = [
+  { name: 'San Diego', tz: 'America/Los_Angeles', lat: 32.7157, lon: -117.1611, unit: 'fahrenheit', symbol: '°F' },
+  { name: 'Bhaktapur', tz: 'Asia/Kathmandu', lat: 27.6710, lon: 85.4298, unit: 'celsius', symbol: '°C' },
+] as const;
+
+function weatherLabel(code: number): string {
+  if (code === 0) return '☀️ Clear';
+  if ([1,2].includes(code)) return '🌤️ Partly cloudy';
+  if (code === 3) return '☁️ Cloudy';
+  if ([45,48].includes(code)) return '🌫️ Fog';
+  if ([51,53,55,56,57].includes(code)) return '🌦️ Drizzle';
+  if ([61,63,65,66,67,80,81,82].includes(code)) return '🌧️ Rain';
+  if ([71,73,75,77,85,86].includes(code)) return '❄️ Snow';
+  if ([95,96,99].includes(code)) return '⛈️ Thunderstorm';
+  return '🌡️ Weather';
+}
+
+function CityClocks() {
+  const [now, setNow] = useState(() => new Date());
+  const [weather, setWeather] = useState<Record<string, string>>({});
+  useEffect(() => {
+    const t = setInterval(() => setNow(new Date()), 1000);
+    return () => clearInterval(t);
+  }, []);
+  useEffect(() => {
+    let cancelled = false;
+    const load = async () => {
+      const out: Record<string, string> = {};
+      await Promise.all(CITIES.map(async (c) => {
+        try {
+          const r = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${c.lat}&longitude=${c.lon}&current=temperature_2m,weather_code&temperature_unit=${c.unit}`);
+          if (!r.ok) throw new Error('weather');
+          const d = await r.json();
+          out[c.name] = `${weatherLabel(d.current.weather_code)} ${Math.round(d.current.temperature_2m)}${c.symbol}`;
+        } catch { out[c.name] = '—'; }
+      }));
+      if (!cancelled) setWeather(out);
+    };
+    load();
+    const t = setInterval(load, 15 * 60 * 1000);
+    return () => { cancelled = true; clearInterval(t); };
+  }, []);
+  return (
+    <div className="topbar" aria-label="San Diego and Bhaktapur local time and weather">
+      {CITIES.map((c) => (
+        <div key={c.name} className={`topbar-city topbar-${c.name === 'San Diego' ? 'left' : 'right'}`}>
+          <strong>{c.name}</strong>
+          <span className="topbar-time">{new Intl.DateTimeFormat('en-US', { timeZone: c.tz, hour: 'numeric', minute: '2-digit', second: '2-digit', hour12: true }).format(now)}</span>
+          <span className="topbar-date">{new Intl.DateTimeFormat('en-US', { timeZone: c.tz, weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' }).format(now)}</span>
+          <span className="topbar-weather">{weather[c.name] ?? '…'}</span>
+        </div>
+      ))}
+    </div>
+  );
+}
+
 function App() {
   return (
     <Router>
       <div className="app">
+        <CityClocks />
         {/* Navigation Header */}
         <nav className="navbar">
           <div className="nav-content">
