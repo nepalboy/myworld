@@ -232,3 +232,11 @@
 
 .site-search { display: flex !important; align-items: center; }
 .site-search-agent-badge { margin-left: 8px !important; margin-right: 0 !important; flex: 0 0 auto; }
+
+/* Badge and input on one row: input 280px, badge to its right */
+.site-search { max-width: 470px !important; flex-wrap: nowrap !important; }
+.site-search-input { flex: 0 1 280px !important; max-width: 280px; }
+@media (max-width: 768px) {
+  .site-search { max-width: none !important; }
+  .site-search-input { flex: 1 1 auto !important; max-width: none; }
+}
