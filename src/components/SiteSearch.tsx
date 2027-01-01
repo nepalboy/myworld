@@ -373,6 +373,7 @@ export default function SiteSearch() {
                       <a
                         className="site-search-result"
                         href={item.url}
+                        onClick={() => setIsOpen(false)}
                         {...(isSameTabUrl(item.url)
                           ? {}
                           : { target: '_blank', rel: 'noopener noreferrer' })}
