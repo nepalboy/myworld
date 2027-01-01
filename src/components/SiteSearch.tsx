@@ -280,35 +280,6 @@ export default function SiteSearch() {
 
   return (
     <div className="site-search" ref={rootRef}>
-      <span className="site-search-icon" aria-hidden="true">
-        🔍
-      </span>
-      <input
-        ref={inputRef}
-        className="site-search-input"
-        type="search"
-        value={query}
-        placeholder="Ask Everest…"
-        aria-label="Search Nepaliboy.com"
-        role="combobox"
-        aria-expanded={showPanel}
-        aria-controls={listboxId}
-        aria-activedescendant={
-          showPanel && results[activeIndex]
-            ? `${listboxId}-option-${activeIndex}`
-            : undefined
-        }
-        autoComplete="off"
-        onChange={(event) => {
-          setQuery(event.target.value);
-          setAiAnswer('');
-          setAiResults([]);
-          setActiveIndex(0);
-          setIsOpen(true);
-        }}
-        onFocus={() => setIsOpen(true)}
-        onKeyDown={handleKeyDown}
-      />
       {hasQuery && (
         <button
           type="button"
@@ -347,6 +318,32 @@ export default function SiteSearch() {
                   </div>
                 </div>
               </div>
+      <input
+        ref={inputRef}
+        className="site-search-input site-search-panel-input"
+        type="search"
+        value={query}
+        placeholder="Ask Everest…"
+        aria-label="Search Nepaliboy.com"
+        role="combobox"
+        aria-expanded={showPanel}
+        aria-controls={listboxId}
+        aria-activedescendant={
+          showPanel && results[activeIndex]
+            ? `${listboxId}-option-${activeIndex}`
+            : undefined
+        }
+        autoComplete="off"
+        onChange={(event) => {
+          setQuery(event.target.value);
+          setAiAnswer('');
+          setAiResults([]);
+          setActiveIndex(0);
+          setIsOpen(true);
+        }}
+        onFocus={() => setIsOpen(true)}
+        onKeyDown={handleKeyDown}
+      />
               <div className="site-search-chips">
                 {AI_PRIMERS.map((primer) => (
                   <button

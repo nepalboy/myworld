@@ -240,3 +240,10 @@
   .site-search { max-width: none !important; }
   .site-search-input { flex: 1 1 auto !important; max-width: none; }
 }
+
+/* No navbar search bar: Ask Everest badge only, input lives in panel */
+.site-search { max-width: none !important; }
+.site-search-panel-input { width: 100% !important; max-width: none !important;
+  flex: none !important; margin-bottom: 10px; color: #111827 !important;
+  background: #ffffff !important; border: 1px solid #9ca3af !important; }
+.site-search-panel { right: 0; left: auto; }
