@@ -23,6 +23,11 @@ const POPULAR_SEARCHES = [
 
 const MAX_RESULTS = 8;
 
+// Live AI search agent (nepalboy/site-agent on Cloudflare Workers).
+const AI_ENDPOINT = 'https://site-agent.ravi-dhungel.workers.dev/ask';
+
+interface AiResult { title: string; description: string; url: string; }
+
 function normalize(value: string): string {
   return value
     .toLowerCase()
@@ -186,6 +191,9 @@ export default function SiteSearch() {
   const [query, setQuery] = useState('');
   const [isOpen, setIsOpen] = useState(false);
   const [activeIndex, setActiveIndex] = useState(0);
+  const [aiAnswer, setAiAnswer] = useState('');
+  const [aiResults, setAiResults] = useState<AiResult[]>([]);
+  const [aiLoading, setAiLoading] = useState(false);
   const rootRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const listboxId = useId();
@@ -232,6 +240,28 @@ export default function SiteSearch() {
     inputRef.current?.focus();
   }
 
+  async function askAi() {
+    const question = query.trim();
+    if (!question || aiLoading) return;
+    setAiLoading(true);
+    setAiAnswer('');
+    setAiResults([]);
+    try {
+      const res = await fetch(AI_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ question }),
+      });
+      const data = await res.json();
+      setAiAnswer(data.answer || data.error || 'No answer right now.');
+      setAiResults(data.results || []);
+    } catch {
+      setAiAnswer('The AI search agent is unavailable right now.');
+    } finally {
+      setAiLoading(false);
+    }
+  }
+
   function runPopularSearch(term: string) {
     setQuery(term);
     setActiveIndex(0);
@@ -262,6 +292,8 @@ export default function SiteSearch() {
         autoComplete="off"
         onChange={(event) => {
           setQuery(event.target.value);
+          setAiAnswer('');
+          setAiResults([]);
           setActiveIndex(0);
           setIsOpen(true);
         }}
@@ -281,6 +313,39 @@ export default function SiteSearch() {
 
       {showPanel && (
         <div className="site-search-panel">
+          {hasQuery && (
+            <div className="site-search-ai">
+              <button
+                type="button"
+                className="site-search-ai-button"
+                onClick={askAi}
+                disabled={aiLoading}
+              >
+                {aiLoading ? '🏔️ Asking Everest…' : '🏔️ Ask AI about this'}
+              </button>
+              {aiAnswer && <p className="site-search-ai-answer">{aiAnswer}</p>}
+              {aiResults.length > 0 && (
+                <ul className="site-search-results">
+                  {aiResults.map((item) => (
+                    <li key={item.url}>
+                      <a
+                        className="site-search-result"
+                        href={item.url}
+                        {...(isSameTabUrl(item.url)
+                          ? {}
+                          : { target: '_blank', rel: 'noopener noreferrer' })}
+                      >
+                        <span className="site-search-result-title">{item.title}</span>
+                        <span className="site-search-result-description">
+                          {item.description}
+                        </span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          )}
           {hasQuery && results.length > 0 && (
             <ul className="site-search-results" role="listbox" id={listboxId}>
               {results.map((item, index) => {

@@ -172,3 +172,9 @@
     font-size: 1rem; /* avoids iOS zoom on focus */
   }
 }
+
+.site-search-ai { padding: 10px 12px; border-bottom: 1px solid rgba(128,128,128,.25); }
+.site-search-ai-button { width: 100%; padding: 8px 12px; border-radius: 10px; border: 0;
+  background: #2563eb; color: #fff; font-weight: 600; cursor: pointer; }
+.site-search-ai-button:disabled { opacity: .6; cursor: wait; }
+.site-search-ai-answer { margin: 10px 2px 4px; white-space: pre-wrap; line-height: 1.5; }
